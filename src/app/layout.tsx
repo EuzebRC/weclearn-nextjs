@@ -1,6 +1,12 @@
 import { Outfit } from 'next/font/google';
 import './globals.css';
 
+export const metadata = {
+  title: "WEC Learn",
+  icons: [{ rel: "icon", url: "/favicon.png" }],
+};
+
+
 import { SidebarProvider } from '@/context/SidebarContext';
 import { ThemeProvider } from '@/context/ThemeContext';
 
