@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WECLEARN Next.js — Installation & Testing</title>
+  <link rel="stylesheet" href="/docs/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div class="badge">✨ WECLEARN Next.js 16 • Offline-first DB • Admin panel</div>
+      <h1>Installation & Testing (VS Code)</h1>
+      <p>
+        This project replaces the old HTML/CSS frontend with a modern <b>Next.js 16</b> app, including:
+        public site, Udemy-style navbar, scrolling testimonials, and an admin panel.
+      </p>
+    </div>
+
+    <h2>1) Requirements</h2>
+    <div class="grid">
+      <div class="card">
+        <p><b>Node.js</b> (LTS recommended) and <b>npm</b>.</p>
+        <p class="small">If you already use VS Code, you are good.</p>
+      </div>
+      <div class="card">
+        <p><b>VS Code extensions</b> (optional): ESLint, Tailwind CSS IntelliSense.</p>
+      </div>
+    </div>
+
+    <h2>2) Open the project</h2>
+    <div class="card">
+      <p>Unzip <b>weclearn-nextjs.zip</b> and open the folder in VS Code.</p>
+    </div>
+
+    <h2>3) Install dependencies</h2>
+    <div class="card">
+      <p>Open VS Code Terminal (<span class="kbd">Ctrl</span> + <span class="kbd">`</span>) and run:</p>
+      <div class="code">npm install</div>
+    </div>
+
+    <h2>4) Create your first Admin user</h2>
+    <div class="card">
+      <p>Run this once (replace email/password):</p>
+      <div class="code">npm run seed:admin -- admin@weclearn.rw StrongPassword123</div>
+      <p class="small">
+        This creates a local admin in SQLite (data/weclearn.db). Later you can replace this with Supabase Auth.
+      </p>
+    </div>
+
+    <h2>5) Start the dev server</h2>
+    <div class="card">
+      <div class="code">npm run dev</div>
+      <p>Then open: <b>http://localhost:3000</b></p>
+    </div>
+
+    <h2>6) Quick testing checklist</h2>
+    <div class="grid">
+      <div class="card">
+        <p><b>Public website</b></p>
+        <ul>
+          <li>Navbar mega menu works (“All Certifications”)</li>
+          <li>Search bar shows suggestions</li>
+          <li>Testimonials scroll smoothly</li>
+        </ul>
+      </div>
+      <div class="card">
+        <p><b>Admin panel</b></p>
+        <ul>
+          <li>Open <b>/admin/login</b></li>
+          <li>Log in with the admin account you seeded</li>
+          <li>Create courses, publish them, and view them on the public site</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>7) Notes about payments</h2>
+    <div class="card">
+      <p>
+        Paid courses are <b>not hidden</b>. If payments are not active, logged-in users see a form
+        that captures their details and the course they wanted (saved as a lead).
+      </p>
+      <p>
+        Only logged-in users can see paid prices. Logged-out users see <b>“Price locked”</b>.
+      </p>
+    </div>
+
+    <hr/>
+    <div class="small">
+      Need to move back to Supabase later? We can swap the DB layer and auth strategy without changing the UI.
+    </div>
+  </div>
+</body>
+</html>
