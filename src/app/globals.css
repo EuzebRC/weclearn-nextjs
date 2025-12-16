@@ -2,6 +2,36 @@
 
 @custom-variant dark (&:is(.dark *));
 
+html, body {
+  height: 100%;
+}
+body {
+  background: white;
+  color: #0f172a;
+}
+
+
+:root{
+  --dark-blue: #497b8d;
+  --main-color: #00b0f0;
+  --second-color: #ec008c;
+  --bg-color: #fff;
+  --text-color: #000;
+  --second-bg-color: #7ed6f7;
+  --second-cl-ligh: #ff9fd9;
+  --other-color: rgb(255, 208, 236);
+  --other-with-color: rgb(63, 63, 63);
+  --other: #ffffff;
+  --hd-color: #00000027;
+  --white-sd: #CDF6FD;
+
+  --h1-font: 85.8px;
+  --h2-font: 40px;
+  --h3-font: 35px;
+  --p-font: 13px;
+  --italic: italic;
+}
+
 @theme {
   --font-*: initial;
   --font-outfit: Outfit, sans-serif;
