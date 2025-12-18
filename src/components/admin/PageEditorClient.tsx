@@ -24,6 +24,7 @@ export default function PageEditorClient({ id }: { id: string }) {
   const [templates, setTemplates] = useState<Template[]>([]);
   const [importOpen, setImportOpen] = useState(false);
   const toast = useToast();
+  const [publishing, setPublishing] = useState(false);
   const [savingSectionId, setSavingSectionId] = useState<string | null>(null);
   const [uploading, setUploading] = useState(false);
 
@@ -60,11 +61,15 @@ export default function PageEditorClient({ id }: { id: string }) {
   async function togglePublish() {
     if (!page) return;
     const newStatus = page.status === 'published' ? 'draft' : 'published';
+    setPublishing(true);
     try {
       const res = await fetchJson(`/api/admin/pages/${id}`, { method: 'PATCH', body: JSON.stringify({ status: newStatus }) });
       setPage(res.page);
+      toast.showToast(newStatus === 'published' ? 'Page published' : 'Page unpublished', 'success');
     } catch (err: any) {
       toast.showToast('Failed to update status: ' + (err?.message || String(err)), 'error');
+    } finally {
+      setPublishing(false);
     }
   }
 
@@ -96,6 +101,7 @@ export default function PageEditorClient({ id }: { id: string }) {
       const s: Section = res.section;
       setSections((prev) => [...prev, s].sort((a, b) => a.order - b.order));
       setSelectedId(s.id);
+      toast.showToast('Section added', 'success');
     } catch (err: any) {
       toast.showToast('Failed to add section: ' + (err?.message || String(err)), 'error');
     }
@@ -357,11 +363,19 @@ export default function PageEditorClient({ id }: { id: string }) {
           <button className="rounded border px-3 py-1 text-sm" onClick={() => openImport()}>Import Template</button>
         </div>
         <div className="flex items-center gap-3">
-          <label className="flex items-center gap-2">
-            <input type="checkbox" checked={page?.status === 'published'} onChange={togglePublish} />
-            <span className="text-sm">Published</span>
-          </label>
-          <button className="rounded bg-blue-600 px-3 py-1 text-white text-sm" onClick={() => { toast.showToast('Autosaved to server after each change', 'info'); }}>Save</button>
+          <div>
+            <span className="text-sm mr-2">Status: </span>
+            <span className={`text-sm font-semibold ${page?.status === 'published' ? 'text-green-600' : 'text-slate-600'}`}>{page?.status ?? '—'}</span>
+          </div>
+          <button
+            type="button"
+            className={`rounded px-3 py-1 text-sm ${page?.status === 'published' ? 'bg-yellow-500 text-white' : 'bg-green-600 text-white'} ${publishing ? 'opacity-70 cursor-not-allowed' : ''}`}
+            onClick={togglePublish}
+            disabled={!page || publishing}
+          >
+            {publishing ? (page?.status === 'published' ? 'Unpublishing…' : 'Publishing…') : (page?.status === 'published' ? 'Unpublish' : 'Publish')}
+          </button>
+          <button className="rounded border px-3 py-1 text-sm" onClick={() => { toast.showToast('Autosaved to server after each change', 'info'); }}>Save</button>
         </div>
       </div>
 
