@@ -63,7 +63,7 @@ export default function Navbar() {
           <button
             type="button"
             onClick={() => setMegaOpen((v) => !v)}
-            className="inline-flex items-center gap-2 rounded-full border px-4 py-2 text-sm font-medium hover:bg-slate-50"
+            className="inline-flex items-center gap-2 rounded-full border px-4 py-2 text-sm font-medium"
             aria-haspopup="menu"
             aria-expanded={megaOpen}
           >
@@ -145,7 +145,7 @@ export default function Navbar() {
           <Link
             href="/courses"
             className={classNames(
-              'rounded-full px-3 py-2 text-sm font-medium hover:bg-slate-50',
+              'rounded-full px-3 py-2 text-sm font-medium',
               pathname.startsWith('/courses') && 'bg-slate-50'
             )}
           >
@@ -164,11 +164,11 @@ export default function Navbar() {
           ) : (
             <>
               {role === 'admin' && (
-                <Link href="/admin" className="rounded-full px-3 py-2 text-sm font-semibold hover:bg-slate-50">
+                <Link href="/admin" className="rounded-full px-3 py-2 text-sm font-semibold hover:bg-slate-100">
                   Admin
                 </Link>
               )}
-              <button onClick={() => signOut({ callbackUrl: '/' })} className="rounded-full px-3 py-2 text-sm font-semibold hover:bg-slate-50">
+              <button onClick={() => signOut({ callbackUrl: '/' })} className="rounded-full px-3 py-2 text-sm font-semibold hover:bg-slate-100">
                 Sign out
               </button>
             </>

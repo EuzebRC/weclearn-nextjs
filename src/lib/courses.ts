@@ -10,6 +10,7 @@ export type Course = {
   image_profile?: string;
   image_background?: string;
   video_intro?: string;
+  skills?: string[];
   category: string;
   level: string;
   is_paid: number;
@@ -20,35 +21,40 @@ export type Course = {
 
 export function listPublishedCourses(limit = 12): Course[] {
   const db = getDb();
-  return db
+  const rows = db
     .prepare(
-      `SELECT id, slug, title, description, description_short, description_long, image_profile, image_background, video_intro, category, level, is_paid, price_cents, currency, status
+      `SELECT id, slug, title, description, description_short, description_long, image_profile, image_background, video_intro, skills, category, level, is_paid, price_cents, currency, status
        FROM courses WHERE status = 'published'
        ORDER BY updated_at DESC LIMIT ?`
     )
-    .all(limit) as Course[];
+    .all(limit) as any[];
+  return rows.map((r) => ({ ...r, skills: r.skills ? JSON.parse(r.skills) : [] })) as Course[];
 }
 
 export function getCourseBySlug(slug: string): Course | null {
   const db = getDb();
   const row = db
     .prepare(
-      `SELECT id, slug, title, description, description_short, description_long, image_profile, image_background, video_intro, category, level, is_paid, price_cents, currency, status
+      `SELECT id, slug, title, description, description_short, description_long, image_profile, image_background, video_intro, skills, category, level, is_paid, price_cents, currency, status
        FROM courses WHERE slug = ?`
     )
-    .get(slug);
-  return (row as Course) ?? null;
+    .get(slug) as any;
+  if (!row) return null;
+  row.skills = row.skills ? JSON.parse(row.skills) : [];
+  return row as Course;
 }
 
 export function getCourseById(id: number): Course | null {
   const db = getDb();
   const row = db
     .prepare(
-      `SELECT id, slug, title, description, description_short, description_long, image_profile, image_background, video_intro, category, level, is_paid, price_cents, currency, status
+      `SELECT id, slug, title, description, description_short, description_long, image_profile, image_background, video_intro, skills, category, level, is_paid, price_cents, currency, status
        FROM courses WHERE id = ?`
     )
-    .get(id);
-  return (row as Course) ?? null;
+    .get(id) as any;
+  if (!row) return null;
+  row.skills = row.skills ? JSON.parse(row.skills) : [];
+  return row as Course;
 }
 
 export function upsertCourse(course: Partial<Course> & { title: string; slug: string }) {
@@ -56,7 +62,7 @@ export function upsertCourse(course: Partial<Course> & { title: string; slug: st
   const existing = db.prepare(`SELECT id FROM courses WHERE slug = ?`).get(course.slug) as any;
   if (existing?.id) {
     db.prepare(
-      `UPDATE courses SET title=?, description=?, description_short=?, description_long=?, image_profile=?, image_background=?, video_intro=?, category=?, level=?, is_paid=?, price_cents=?, currency=?, status=?, updated_at=datetime('now') WHERE id=?`
+      `UPDATE courses SET title=?, description=?, description_short=?, description_long=?, image_profile=?, image_background=?, video_intro=?, skills=?, category=?, level=?, is_paid=?, price_cents=?, currency=?, status=?, updated_at=datetime('now') WHERE id=?`
     ).run(
       course.title,
       course.description ?? '',
@@ -65,6 +71,7 @@ export function upsertCourse(course: Partial<Course> & { title: string; slug: st
       course.image_profile ?? null,
       course.image_background ?? null,
       course.video_intro ?? null,
+      JSON.stringify(course.skills ?? []),
       course.category ?? 'General',
       course.level ?? 'Beginner',
       Number(course.is_paid ?? 0),
@@ -76,8 +83,8 @@ export function upsertCourse(course: Partial<Course> & { title: string; slug: st
     return { id: existing.id };
   }
   const info = db.prepare(
-    `INSERT INTO courses (slug, title, description, description_short, description_long, image_profile, image_background, video_intro, category, level, is_paid, price_cents, currency, status)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
+    `INSERT INTO courses (slug, title, description, description_short, description_long, image_profile, image_background, video_intro, skills, category, level, is_paid, price_cents, currency, status)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
   ).run(
     course.slug,
     course.title,
@@ -87,6 +94,7 @@ export function upsertCourse(course: Partial<Course> & { title: string; slug: st
     course.image_profile ?? null,
     course.image_background ?? null,
     course.video_intro ?? null,
+    JSON.stringify(course.skills ?? []),
     course.category ?? 'General',
     course.level ?? 'Beginner',
     Number(course.is_paid ?? 0),
@@ -99,7 +107,8 @@ export function upsertCourse(course: Partial<Course> & { title: string; slug: st
 
 export function listCoursesAdmin(): Course[] {
   const db = getDb();
-  return db.prepare(`SELECT id, slug, title, description, description_short, description_long, image_profile, image_background, video_intro, category, level, is_paid, price_cents, currency, status FROM courses ORDER BY updated_at DESC`).all() as Course[];
+  const rows = db.prepare(`SELECT id, slug, title, description, description_short, description_long, image_profile, image_background, video_intro, skills, category, level, is_paid, price_cents, currency, status FROM courses ORDER BY updated_at DESC`).all() as any[];
+  return rows.map((r) => ({ ...r, skills: r.skills ? JSON.parse(r.skills) : [] })) as Course[];
 }
 
 export function deleteCourse(id: number) {

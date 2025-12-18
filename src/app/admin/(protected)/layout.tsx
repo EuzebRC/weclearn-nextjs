@@ -18,39 +18,13 @@ export default async function ProtectedAdminLayout({ children }: { children: Rea
 
   return (
     <SessionProvider session={session as any}>
-      <div className="min-h-screen bg-slate-50">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-0 lg:grid-cols-[260px_1fr]">
-          <aside className="border-b bg-white p-4 lg:min-h-screen lg:border-b-0 lg:border-r">
-            <Link href="/admin" className="flex items-center gap-2 font-bold">
-              <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-slate-900 text-white">
-                W
-              </span>
-              Admin
-            </Link>
-            <nav className="mt-6 grid gap-1 text-sm">
-              <Link className="rounded-xl px-3 py-2 font-semibold hover:bg-slate-50" href="/admin">
-                Dashboard
-              </Link>
-              <Link className="rounded-xl px-3 py-2 font-semibold hover:bg-slate-50" href="/admin/courses">
-                Courses
-              </Link>
-              <Link className="rounded-xl px-3 py-2 font-semibold hover:bg-slate-50" href="/admin/leads">
-                Leads
-              </Link>
-              <Link className="rounded-xl px-3 py-2 font-semibold hover:bg-slate-50" href="/admin/payments">
-                Payments
-              </Link>
-              <Link className="rounded-xl px-3 py-2 font-semibold hover:bg-slate-50" href="/">
-                Back to site
-              </Link>
-            </nav>
-
-            <div className="mt-8 rounded-2xl border bg-slate-50 p-3 text-xs text-slate-600">
-              Admin access is protected by role. Create an admin user using the provided seed script.
-            </div>
-          </aside>
-
-          <main className="p-4 sm:p-8">{children}</main>
+      <div className="min-h-full bg-white">
+        {/* Protected admin pages should use the global admin layout (sidebar/header).
+            This layout only enforces authentication and provides SessionProvider.
+            The actual sidebar/header is rendered by the parent admin layout.
+        */}
+        <div className="p-4 sm:p-8 bg-transparent" style={{ height: 'auto', minHeight: '100%' }}>
+          {children}
         </div>
       </div>
     </SessionProvider>

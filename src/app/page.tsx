@@ -1,14 +1,16 @@
 import SectionRenderer from '@/components/site/SectionRenderer';
+import { SectionInstance } from '@/lib/builder/templates';
+import Navbar from '@/components/site/Navbar';
 
 export default function HomePage() {
-  const sections = [
+  const sections: SectionInstance[] = [
     {
       id: 'hero-1',
       type: 'hero',
       props: {
-        headline: 'Learn. Get Certified. Level up.',
+        headline: 'Welcome to WECLEARN, an E-learning Platform of Worldwide E-Learning Campus!',
         subheadline:
-          'Professional certifications, career-ready training, and real support — built for results.',
+          'The best E-Learning & Certification Platform. Discover endless learning possibilities with us. From UK degree progression through vocationally related pathways to professional certifications like PMP, PHRI, CIPS, and IT courses, we are your gateway to educational excellence.',
         primaryText: 'Browse Courses',
         primaryHref: '/courses',
         secondaryText: 'Contact us',
@@ -37,5 +39,10 @@ export default function HomePage() {
     },
   ];
 
-  return <SectionRenderer sections={sections} />;
+  return (
+    <>
+      <Navbar />
+      <SectionRenderer sections={sections} />
+    </>
+  );
 }

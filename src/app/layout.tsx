@@ -3,12 +3,11 @@ import './globals.css';
 
 export const metadata = {
   title: "WEC Learn",
-  icons: [{ rel: "icon", url: "/favicon.png" }],
+  icons: [{ rel: "icon", url: "public/favicon.png" }],
 };
 
 
-import { SidebarProvider } from '@/context/SidebarContext';
-import { ThemeProvider } from '@/context/ThemeContext';
+import Providers from '@/components/Providers';
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -22,10 +21,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${outfit.className} dark:bg-gray-900`}>
-        <ThemeProvider>
-          <SidebarProvider>{children}</SidebarProvider>
-        </ThemeProvider>
+        <Providers>{children}</Providers>
       </body>
     </html>
   );
+
 }

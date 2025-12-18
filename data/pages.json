@@ -1,0 +1,18 @@
+[
+  {
+    "id": "b5e34b26-81a3-409d-8296-aacf094af232",
+    "name": "about",
+    "slug": "about",
+    "status": "draft",
+    "createdAt": "2025-12-18T16:41:44.011Z",
+    "updatedAt": "2025-12-18T16:41:44.011Z"
+  },
+  {
+    "id": "83f5eb7f-4074-40e0-9f83-d638e123b208",
+    "name": "about-us",
+    "slug": "about-us",
+    "status": "published",
+    "createdAt": "2025-12-18T18:54:55.625Z",
+    "updatedAt": "2025-12-18T19:31:09.269Z"
+  }
+]

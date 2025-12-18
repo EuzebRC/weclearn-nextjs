@@ -9,7 +9,7 @@ async function requireAdmin() {
   return session;
 }
 
-export async function POST(req: Request) {
+export async function POST(req: any) {
   const s = await requireAdmin();
   if (!s) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
 

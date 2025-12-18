@@ -21,7 +21,7 @@ export default async function AdminLeadsPage() {
       ORDER BY l.created_at DESC
       `
     )
-    .all();
+    .all() as any[];
 
   return (
     <div className="space-y-6">

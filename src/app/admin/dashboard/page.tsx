@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
-import { EcommerceMetrics } from "@/components/ecommerce/EcommerceMetrics";
 import React from "react";
-import MonthlyTarget from "@/components/ecommerce/MonthlyTarget";
-import MonthlySalesChart from "@/components/ecommerce/MonthlySalesChart";
-import StatisticsChart from "@/components/ecommerce/StatisticsChart";
-import RecentOrders from "@/components/ecommerce/RecentOrders";
-import DemographicCard from "@/components/ecommerce/DemographicCard";
+import UsersCard from "@/components/admin/UsersCard";
+import StudentsCard from "@/components/admin/StudentsCard";
+import MonthlyVisitsCard from "@/components/admin/MonthlyVisitsCard";
+import MonthlyEnrollmentsCard from "@/components/admin/MonthlyEnrollmentsCard";
+import SallsThisMonth from "@/components/admin/SallsThisMonth";
+import VisitsTrendChart from "@/components/admin/VisitsTrendChart";
+
 
 export const metadata: Metadata = {
   title:
@@ -16,26 +17,31 @@ export const metadata: Metadata = {
 export default function Dashboard() {
   return (
     <div className="grid grid-cols-12 gap-4 md:gap-6">
+      {/* Left column: key metrics */}
       <div className="col-span-12 space-y-6 xl:col-span-7">
-        <EcommerceMetrics />
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+          <UsersCard />
+          <StudentsCard />
+        </div>
 
-        <MonthlySalesChart />
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+          <div className="w-full">
+            <MonthlyVisitsCard />
+          </div>
+          <div className="w-full">
+            <MonthlyEnrollmentsCard />
+          </div>
+        </div>
       </div>
 
+      {/* Right column: conversion / sales metric */}
       <div className="col-span-12 xl:col-span-5">
-        <MonthlyTarget />
+        <SallsThisMonth visits={12034} enrollments={360} />
       </div>
 
+      {/* Visits trend (full width at bottom) */}
       <div className="col-span-12">
-        <StatisticsChart />
-      </div>
-
-      <div className="col-span-12 xl:col-span-5">
-        <DemographicCard />
-      </div>
-
-      <div className="col-span-12 xl:col-span-7">
-        <RecentOrders />
+        <VisitsTrendChart initialRange="month" />
       </div>
     </div>
   );

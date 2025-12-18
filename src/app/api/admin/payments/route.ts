@@ -17,7 +17,7 @@ export async function GET() {
   return NextResponse.json({ providers: rows });
 }
 
-export async function POST(req: Request) {
+export async function POST(req: any) {
   const s = await requireAdmin();
   if (!s) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
 

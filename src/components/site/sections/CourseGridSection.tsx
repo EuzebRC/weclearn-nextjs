@@ -49,25 +49,38 @@ export default async function CourseGridSection(props: { title: string; subtitle
             const priceLabel = paid
               ? (isLoggedIn ? formatMoney(c.currency, c.price_cents) : 'Price locked')
               : 'Free';
-
             return (
               <Link
                 key={c.id}
                 href={`/courses/${c.slug}`}
-                className="group rounded-3xl border bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
+                className="group rounded-3xl overflow-hidden bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-md"
               >
-                <div className="flex items-start justify-between gap-3">
-                  <div>
-                    <p className="text-xs font-semibold text-slate-500">{c.category} • {c.level}</p>
-                    <h3 className="mt-2 text-lg font-bold">{c.title}</h3>
+                <div
+                  className="h-44 bg-cover bg-center relative"
+                  style={{ backgroundImage: `url(${c.image_background || '/images/shape/grid-01.svg'})` }}
+                >
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
+                  <div className="absolute left-4 bottom-4 flex items-center gap-3">
+                    <img src={c.image_profile || '/logo/logo.png'} alt="profile" className="h-12 w-12 rounded-full border-2 border-white object-cover" />
+                    <div className="text-white">
+                      <p className="text-xs font-semibold opacity-90">{c.category} • {c.level}</p>
+                      <h3 className="text-lg font-bold leading-tight">{c.title}</h3>
+                    </div>
                   </div>
-                  <div className="rounded-full bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-700">
-                    {priceLabel}
-                  </div>
+                  <div className="absolute right-4 top-4 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-slate-900">{paid ? priceLabel : 'Free'}</div>
                 </div>
-                <p className="mt-3 line-clamp-3 text-sm text-slate-600">{c.description || 'Course description coming soon.'}</p>
-                <div className="mt-4 text-sm font-semibold text-slate-900 group-hover:underline">
-                  View details →
+
+                <div className="p-5">
+                  <p className="text-sm text-slate-700 line-clamp-3">{c.description_short || c.description || 'Course description coming soon.'}</p>
+                  {(c.skills && c.skills.length > 0) && (
+                    <ul className="mt-3 flex flex-wrap gap-2">
+                      {c.skills.slice(0,4).map((s, i) => (
+                        <li key={i} className="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-700">{s}</li>
+                      ))}
+                    </ul>
+                  )}
+
+                  <div className="mt-4 text-sm font-semibold text-slate-900 group-hover:underline">View details →</div>
                 </div>
               </Link>
             );

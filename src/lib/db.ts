@@ -104,6 +104,35 @@ function initSchema(db: Database.Database) {
       updated_at TEXT NOT NULL DEFAULT (datetime('now'))
     );
   `);
+
+  // Ensure migrations for added columns in `courses` table (if table existed before)
+  try {
+    const cols = db.prepare(`PRAGMA table_info(courses)`).all() as Array<{ name: string }>;
+    const existing = new Set(cols.map((c) => c.name));
+    const migrations: Array<{ name: string; ddl: string }> = [
+      { name: 'description_short', ddl: `ALTER TABLE courses ADD COLUMN description_short TEXT NOT NULL DEFAULT ''` },
+      { name: 'description_long', ddl: `ALTER TABLE courses ADD COLUMN description_long TEXT NOT NULL DEFAULT ''` },
+      { name: 'image_profile', ddl: `ALTER TABLE courses ADD COLUMN image_profile TEXT` },
+      { name: 'image_background', ddl: `ALTER TABLE courses ADD COLUMN image_background TEXT` },
+      { name: 'video_intro', ddl: `ALTER TABLE courses ADD COLUMN video_intro TEXT` },
+      { name: 'skills', ddl: `ALTER TABLE courses ADD COLUMN skills TEXT NOT NULL DEFAULT '[]'` },
+    ];
+
+    for (const m of migrations) {
+      if (!existing.has(m.name)) {
+        try {
+          db.exec(m.ddl);
+        } catch (err) {
+          // ignore individual migration errors but log
+          // eslint-disable-next-line no-console
+          console.error('Migration failed for', m.name, err);
+        }
+      }
+    }
+  } catch (e) {
+    // eslint-disable-next-line no-console
+    console.error('Failed to run migrations for courses table', e);
+  }
 }
 
 export function getDb(): Database.Database {
