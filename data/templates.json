@@ -1,152 +1,4045 @@
 [
   {
-    "id": "2c2e926a-263f-47ac-b7a5-11712284eff7",
-    "name": "Hero 1",
+    "id": "tpl-hero-weclearn-1",
+    "name": "Hero — WECLEARN",
     "type": "hero",
     "props": {
-      "headline": "Hero headline 1",
-      "cta": "Get started"
+      "badge": "🚀 Welcome to WECLEARN • Worldwide E-Learning Campus",
+      "headline": "The best E‑Learning &\nCertification Platform.",
+      "subtitle": "Discover endless learning possibilities with us. From UK degree progression through vocationally related pathways to professional certifications like PMP, PHRi, CIPS, and IT courses, we’re your gateway to educational excellence.",
+      "primaryCtaText": "Explore Certifications",
+      "primaryCtaHref": "#categories",
+      "secondaryCtaText": "Tech Support Opportunities",
+      "secondaryCtaHref": "#categories",
+      "imageSrc": "/images/hero.svg",
+      "stats": [
+        {
+          "value": "73+",
+          "label": "Legacy site pages"
+        },
+        {
+          "value": "4",
+          "label": "Certification tracks"
+        },
+        {
+          "value": "100%",
+          "label": "Mobile-first redesign"
+        }
+      ]
     },
-    "createdAt": "2025-12-18T18:09:30.229Z"
+    "thumbnail": "/templates/thumbs/hero-weclearn.svg",
+    "cssHref": "/templates/legacy-index.css",
+    "createdAt": "2025-12-19T00:00:00.000Z"
   },
   {
-    "id": "2ce97d60-e041-408e-9830-4adbb4d0aac5",
-    "name": "Hero 2",
-    "type": "hero",
+    "id": "tpl-categories-overview",
+    "name": "Categories Overview",
+    "type": "container",
     "props": {
-      "headline": "Hero headline 2",
-      "cta": "Get started"
+      "columns": 3,
+      "children": [
+        {
+          "id": "c1",
+          "type": "heading",
+          "props": {
+            "text": "Categories of subject to explore"
+          }
+        },
+        {
+          "id": "c2",
+          "type": "paragraph",
+          "props": {
+            "text": "Explore categories of subjects and learn from certified experts. Earn dual accreditation from the Government of Rwanda and prestigious professional bodies through our accredited higher learning institutions."
+          }
+        },
+        {
+          "id": "c3",
+          "type": "container",
+          "props": {
+            "columns": 3,
+            "children": [
+              {
+                "id": "c3-1",
+                "type": "paragraph",
+                "props": {
+                  "text": "PMI® Professional Course"
+                }
+              },
+              {
+                "id": "c3-2",
+                "type": "paragraph",
+                "props": {
+                  "text": "HRCI® Professional Course"
+                }
+              },
+              {
+                "id": "c3-3",
+                "type": "paragraph",
+                "props": {
+                  "text": "CIPS® Professional Course"
+                }
+              }
+            ]
+          }
+        }
+      ]
     },
-    "createdAt": "2025-12-18T18:09:30.229Z"
+    "thumbnail": "/templates/thumbs/categories-overview.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T00:00:00.000Z"
   },
   {
-    "id": "16ebeca9-3e78-459a-a99c-12bf27b7ad1c",
-    "name": "Hero 3",
-    "type": "hero",
+    "id": "tpl-how-it-works",
+    "name": "How It Works — Steps",
+    "type": "container",
     "props": {
-      "headline": "Hero headline 3",
-      "cta": "Get started"
+      "columns": 1,
+      "children": [
+        {
+          "id": "h1",
+          "type": "heading",
+          "props": {
+            "text": "How it works at WEC"
+          }
+        },
+        {
+          "id": "h2",
+          "type": "paragraph",
+          "props": {
+            "text": "A Guide to Get started"
+          }
+        },
+        {
+          "id": "h3",
+          "type": "container",
+          "props": {
+            "columns": 3,
+            "children": [
+              {
+                "id": "h3-1",
+                "type": "heading",
+                "props": {
+                  "text": "Register at WEC"
+                }
+              },
+              {
+                "id": "h3-2",
+                "type": "heading",
+                "props": {
+                  "text": "View the Categories of courses"
+                }
+              },
+              {
+                "id": "h3-3",
+                "type": "heading",
+                "props": {
+                  "text": "Explore Skills and Certifications"
+                }
+              }
+            ]
+          }
+        }
+      ]
     },
-    "createdAt": "2025-12-18T18:09:30.229Z"
+    "thumbnail": "/templates/thumbs/how-it-works.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T00:00:00.000Z"
   },
   {
-    "id": "fc22e867-704a-4d00-ba5d-d14967bd4914",
-    "name": "Hero 4",
-    "type": "hero",
+    "id": "tpl-testimonials-marquee",
+    "name": "Testimonials Marquee",
+    "type": "testimonialsMarquee",
     "props": {
-      "headline": "Hero headline 4",
-      "cta": "Get started"
+      "items": [
+        {
+          "quote": "IELTS prep lessons were clear and the mock tests boosted my score.",
+          "name": "Grace U.",
+          "role": "Student",
+          "stars": 5
+        },
+        {
+          "quote": "I finally understood cloud basics and started Azure confidently.",
+          "name": "Jean P.",
+          "role": "IT Support",
+          "stars": 5
+        },
+        {
+          "quote": "Great trainers and very professional communication throughout.",
+          "name": "Diane K.",
+          "role": "Operations",
+          "stars": 5
+        }
+      ]
     },
-    "createdAt": "2025-12-18T18:09:30.229Z"
+    "thumbnail": "/templates/thumbs/testimonials-marquee.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T00:00:00.000Z"
   },
   {
-    "id": "32483061-deaa-467b-b025-ba061c658283",
-    "name": "Hero 5",
-    "type": "hero",
+    "id": "tpl-course-cards-grid",
+    "name": "Course Cards Grid",
+    "type": "container",
     "props": {
-      "headline": "Hero headline 5",
-      "cta": "Get started"
+      "columns": 3,
+      "children": [
+        {
+          "id": "g1",
+          "type": "paragraph",
+          "props": {
+            "text": "PMI® Professional Course"
+          }
+        },
+        {
+          "id": "g2",
+          "type": "paragraph",
+          "props": {
+            "text": "HRCI® Professional Course"
+          }
+        },
+        {
+          "id": "g3",
+          "type": "paragraph",
+          "props": {
+            "text": "CIPS® Professional Course"
+          }
+        }
+      ]
     },
-    "createdAt": "2025-12-18T18:09:30.229Z"
+    "thumbnail": "/templates/thumbs/course-cards-grid.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T00:00:00.000Z"
   },
   {
-    "id": "de80b63d-6566-4cae-9faf-c1ca7611cfe1",
-    "name": "Testimonial 1",
-    "type": "testimonial",
+    "id": "tpl-services-6-grid",
+    "name": "Services — 6 Card Grid (Pink)",
+    "type": "container",
     "props": {
-      "author": "User 1",
-      "quote": "This is testimonial 1"
+      "columns": 1,
+      "children": [
+        {
+          "id": "svc-h",
+          "type": "heading",
+          "props": {
+            "text": "Our Outsourcing Services worldwide"
+          }
+        },
+        {
+          "id": "svc-grid",
+          "type": "container",
+          "props": {
+            "columns": 3,
+            "cardMinWidth": 260,
+            "children": [
+              {
+                "id": "s1",
+                "type": "container",
+                "props": {
+                  "columns": 1,
+                  "children": [
+                    {
+                      "id": "s1-i",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "Customer Support",
+                        "bgColor": "#ec0a86",
+                        "textColor": "#ffffff",
+                        "padding": "small"
+                      }
+                    },
+                    {
+                      "id": "s1-b",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "Our Customer Support Agents are equipped with skills to uphold our clients inquiries. We support customers in using different technologies."
+                      }
+                    },
+                    {
+                      "id": "s1-btn",
+                      "type": "button",
+                      "props": {
+                        "text": "Read More",
+                        "href": "#"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "s2",
+                "type": "container",
+                "props": {
+                  "columns": 1,
+                  "children": [
+                    {
+                      "id": "s2-i",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "Setting Appointments",
+                        "bgColor": "#ec0a86",
+                        "textColor": "#ffffff",
+                        "padding": "small"
+                      }
+                    },
+                    {
+                      "id": "s2-b",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "Our Customer Support Agents will be responsible for identifying potential clients, reaching them, and scheduling an appointment for a follow-up visit, either in person or via telephone or via videoconferencing."
+                      }
+                    },
+                    {
+                      "id": "s2-btn",
+                      "type": "button",
+                      "props": {
+                        "text": "Read More",
+                        "href": "#"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "s3",
+                "type": "container",
+                "props": {
+                  "columns": 1,
+                  "children": [
+                    {
+                      "id": "s3-i",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "Social Media",
+                        "bgColor": "#ec0a86",
+                        "textColor": "#ffffff",
+                        "padding": "small"
+                      }
+                    },
+                    {
+                      "id": "s3-b",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "The expertise and time required to run social campaigns involves more than what most companies can handle in-house. We are capable to handle this in your best interest."
+                      }
+                    },
+                    {
+                      "id": "s3-btn",
+                      "type": "button",
+                      "props": {
+                        "text": "Read More",
+                        "href": "#"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "s4",
+                "type": "container",
+                "props": {
+                  "columns": 1,
+                  "children": [
+                    {
+                      "id": "s4-i",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "Front end Development",
+                        "bgColor": "#ec0a86",
+                        "textColor": "#ffffff",
+                        "padding": "small"
+                      }
+                    },
+                    {
+                      "id": "s4-b",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "we are capable of visualizing your ideas to a well organized message that answers all questions from your audience."
+                      }
+                    },
+                    {
+                      "id": "s4-btn",
+                      "type": "button",
+                      "props": {
+                        "text": "Read More",
+                        "href": "#"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "s5",
+                "type": "container",
+                "props": {
+                  "columns": 1,
+                  "children": [
+                    {
+                      "id": "s5-i",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "VOIP Calls & Office Solutions",
+                        "bgColor": "#ec0a86",
+                        "textColor": "#ffffff",
+                        "padding": "small"
+                      }
+                    },
+                    {
+                      "id": "s5-b",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "Our Customer Support Agents are available 24/7 to handle your calls. We also provide reliable VOIP services to support your communication needs."
+                      }
+                    },
+                    {
+                      "id": "s5-btn",
+                      "type": "button",
+                      "props": {
+                        "text": "Read More",
+                        "href": "#"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "s6",
+                "type": "container",
+                "props": {
+                  "columns": 1,
+                  "children": [
+                    {
+                      "id": "s6-i",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "Back end Development",
+                        "bgColor": "#111014",
+                        "textColor": "#ffffff",
+                        "padding": "small"
+                      }
+                    },
+                    {
+                      "id": "s6-b",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "Through our developers, we create lifetime solutions that modernize your working system and make your work easier."
+                      }
+                    },
+                    {
+                      "id": "s6-btn",
+                      "type": "button",
+                      "props": {
+                        "text": "See More",
+                        "href": "#"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
     },
-    "createdAt": "2025-12-18T18:09:30.229Z"
+    "thumbnail": "/templates/thumbs/services-6-grid.svg",
+    "cssHref": "/templates/services-6-grid.css",
+    "createdAt": "2025-12-19T00:00:00.000Z"
   },
   {
-    "id": "f2538172-01f5-4746-98d9-153cd78eaac5",
-    "name": "Testimonial 2",
-    "type": "testimonial",
+    "id": "tpl-categories-cards-4up",
+    "name": "Categories — 4 Card Grid",
+    "type": "container",
     "props": {
-      "author": "User 2",
-      "quote": "This is testimonial 2"
+      "columns": 1,
+      "children": [
+        {
+          "id": "cat-h",
+          "type": "heading",
+          "props": {
+            "text": "Categories of subject to explore"
+          }
+        },
+        {
+          "id": "cat-p",
+          "type": "paragraph",
+          "props": {
+            "text": "Explore categories of subjects and learn from certified experts. Earn dual accreditation from the Government of Rwanda and prestigious professional bodies through our accredited higher learning institutions."
+          }
+        },
+        {
+          "id": "cat-grid",
+          "type": "container",
+          "props": {
+            "columns": 4,
+            "children": [
+              {
+                "id": "card-1",
+                "type": "container",
+                "props": {
+                  "columns": 1,
+                  "children": [
+                    {
+                      "id": "card-1-h",
+                      "type": "heading",
+                      "props": {
+                        "text": "PMI® Professional Course",
+                        "bgColor": "#06b6d4",
+                        "textColor": "#ffffff",
+                        "padding": "small"
+                      }
+                    },
+                    {
+                      "id": "card-1-b",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "• PMP®\n• PMR®\n• Exam Preparation\n• PMI Recertification"
+                      }
+                    },
+                    {
+                      "id": "card-1-btn",
+                      "type": "button",
+                      "props": {
+                        "text": "Read more",
+                        "href": "#"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "card-2",
+                "type": "container",
+                "props": {
+                  "columns": 1,
+                  "children": [
+                    {
+                      "id": "card-2-h",
+                      "type": "heading",
+                      "props": {
+                        "text": "HRCI® Professional Course",
+                        "bgColor": "#06b6d4",
+                        "textColor": "#ffffff",
+                        "padding": "small"
+                      }
+                    },
+                    {
+                      "id": "card-2-b",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "• gPHR®\n• PHRi™\n• SPHRi™\n• Exam Preparation\n• HRCI Recertification"
+                      }
+                    },
+                    {
+                      "id": "card-2-btn",
+                      "type": "button",
+                      "props": {
+                        "text": "Read more",
+                        "href": "#"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "card-3",
+                "type": "container",
+                "props": {
+                  "columns": 1,
+                  "children": [
+                    {
+                      "id": "card-3-h",
+                      "type": "heading",
+                      "props": {
+                        "text": "CIPS® Professional Course",
+                        "bgColor": "#06b6d4",
+                        "textColor": "#ffffff",
+                        "padding": "small"
+                      }
+                    },
+                    {
+                      "id": "card-3-b",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "• Level 2\n• Level 3\n• Level 4\n• Level 5\n• Exam Preparation\n• CIPS Recertification"
+                      }
+                    },
+                    {
+                      "id": "card-3-btn",
+                      "type": "button",
+                      "props": {
+                        "text": "Read more",
+                        "href": "#"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "card-4",
+                "type": "container",
+                "props": {
+                  "columns": 1,
+                  "children": [
+                    {
+                      "id": "card-4-h",
+                      "type": "heading",
+                      "props": {
+                        "text": "CDMD™ Professional Course",
+                        "bgColor": "#06b6d4",
+                        "textColor": "#ffffff",
+                        "padding": "small"
+                      }
+                    },
+                    {
+                      "id": "card-4-b",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "• CDMD™ Fundamentals (Major in Contact Center Support)\n• CDMD™ Fundamentals (Major in Technical Support)\n• Exam Preparation\n• CDMD Recertification"
+                      }
+                    },
+                    {
+                      "id": "card-4-btn",
+                      "type": "button",
+                      "props": {
+                        "text": "Read more",
+                        "href": "#"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
     },
-    "createdAt": "2025-12-18T18:09:30.229Z"
+    "thumbnail": "/templates/thumbs/categories-4-up.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T00:00:00.000Z"
   },
   {
-    "id": "5fe5680d-e445-4f69-b946-9d91ea3059bf",
-    "name": "Testimonial 3",
-    "type": "testimonial",
+    "id": "tpl-legacy-index",
+    "name": "Legacy — Home (Converted)",
+    "type": "container",
     "props": {
-      "author": "User 3",
-      "quote": "This is testimonial 3"
+      "columns": 1,
+      "children": [
+        {
+          "id": "legacy-hero",
+          "type": "hero",
+          "props": {
+            "badge": "Worldwide E-learning Campus",
+            "title": "Are you ready to boost your career?",
+            "subtitle": "At WEC, we provide a complete package that includes IT Bootcamp Programs, Exam Preps, Recertification, Professional Learning Advisors and more.",
+            "primaryCtaText": "Explore Certifications",
+            "primaryCtaHref": "/courses",
+            "secondaryCtaText": "Contact Us",
+            "secondaryCtaHref": "/contact",
+            "imageSrc": "/uploads/old/Weclearn1.png"
+          }
+        },
+        {
+          "id": "legacy-cats-heading",
+          "type": "heading",
+          "props": {
+            "text": "Categories of subject to explore"
+          }
+        },
+        {
+          "id": "legacy-cats-copy",
+          "type": "paragraph",
+          "props": {
+            "text": "Explore categories of subjects and learn from certified experts. Earn dual accreditation from the Government of Rwanda and prestigious professional bodies through our accredited higher learning institutions."
+          }
+        },
+        {
+          "id": "legacy-cats-grid",
+          "type": "container",
+          "props": {
+            "columns": 4,
+            "cardMinWidth": 240,
+            "children": [
+              {
+                "id": "legacy-card-1",
+                "type": "container",
+                "props": {
+                  "columns": 1,
+                  "children": [
+                    {
+                      "id": "lc1-h",
+                      "type": "heading",
+                      "props": {
+                        "text": "PMI® Professional Course"
+                      }
+                    },
+                    {
+                      "id": "lc1-b",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "PMP®, PMR®, Exam Preparation, PMI Recertification"
+                      }
+                    },
+                    {
+                      "id": "lc1-btn",
+                      "type": "button",
+                      "props": {
+                        "text": "Read more",
+                        "href": "/courses"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "legacy-card-2",
+                "type": "container",
+                "props": {
+                  "columns": 1,
+                  "children": [
+                    {
+                      "id": "lc2-h",
+                      "type": "heading",
+                      "props": {
+                        "text": "HRCI® Professional Course"
+                      }
+                    },
+                    {
+                      "id": "lc2-b",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "gPHR®, PHRi™, SPHRi™, Exam Preparation, HRCI Recertification"
+                      }
+                    },
+                    {
+                      "id": "lc2-btn",
+                      "type": "button",
+                      "props": {
+                        "text": "Read more",
+                        "href": "/courses"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "legacy-card-3",
+                "type": "container",
+                "props": {
+                  "columns": 1,
+                  "children": [
+                    {
+                      "id": "lc3-h",
+                      "type": "heading",
+                      "props": {
+                        "text": "CIPS® Professional Course"
+                      }
+                    },
+                    {
+                      "id": "lc3-b",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "Level 2, Level 3, Level 4, Level 5, Exam Preparation, CIPS Recertification"
+                      }
+                    },
+                    {
+                      "id": "lc3-btn",
+                      "type": "button",
+                      "props": {
+                        "text": "Read more",
+                        "href": "/courses"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "legacy-card-4",
+                "type": "container",
+                "props": {
+                  "columns": 1,
+                  "children": [
+                    {
+                      "id": "lc4-h",
+                      "type": "heading",
+                      "props": {
+                        "text": "CDMD™ Professional Course"
+                      }
+                    },
+                    {
+                      "id": "lc4-b",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "CDMD™ Fundamentals, Exam Preparation, CDMD Recertification"
+                      }
+                    },
+                    {
+                      "id": "lc4-btn",
+                      "type": "button",
+                      "props": {
+                        "text": "Read more",
+                        "href": "/courses"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
     },
-    "createdAt": "2025-12-18T18:09:30.229Z"
+    "thumbnail": "/templates/thumbs/legacy-index.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T00:00:00.000Z"
   },
   {
-    "id": "5852e881-3d26-4cbd-8cc0-74e3d65a06f7",
-    "name": "Testimonial 4",
-    "type": "testimonial",
+    "id": "tpl-legacy-about",
+    "name": "Legacy — About (Converted)",
+    "type": "container",
     "props": {
-      "author": "User 4",
-      "quote": "This is testimonial 4"
+      "columns": 1,
+      "children": [
+        {
+          "id": "about-h",
+          "type": "heading",
+          "props": {
+            "text": "About us"
+          }
+        },
+        {
+          "id": "about-p",
+          "type": "paragraph",
+          "props": {
+            "text": "WECLEARN provides training, certification paths and career support. Our programs are designed to help learners progress to higher education and international certifications."
+          }
+        },
+        {
+          "id": "about-image",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/campus.jpeg",
+            "alt": "Campus"
+          }
+        }
+      ]
     },
-    "createdAt": "2025-12-18T18:09:30.229Z"
+    "thumbnail": "/templates/thumbs/legacy-about.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T00:00:00.000Z"
   },
   {
-    "id": "a8eea414-f83f-48ba-b2dc-b17b89fe8347",
-    "name": "Testimonial 5",
-    "type": "testimonial",
+    "id": "tpl-legacy-contact",
+    "name": "Legacy — Contact (Converted)",
+    "type": "container",
     "props": {
-      "author": "User 5",
-      "quote": "This is testimonial 5"
+      "columns": 1,
+      "children": [
+        {
+          "id": "contact-h",
+          "type": "heading",
+          "props": {
+            "text": "Contact Us"
+          }
+        },
+        {
+          "id": "contact-p",
+          "type": "paragraph",
+          "props": {
+            "text": "Get in touch via email info@weclearn.net or call 0788191800. Visit our Kigali campus or reach out through the contact form."
+          }
+        },
+        {
+          "id": "contact-map",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/kigali city.png",
+            "alt": "Kigali"
+          }
+        }
+      ]
     },
-    "createdAt": "2025-12-18T18:09:30.229Z"
+    "thumbnail": "/templates/thumbs/legacy-contact.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T00:00:00.000Z"
   },
   {
-    "id": "df940801-6241-4436-bddc-86c538d73ec0",
-    "name": "FAQ 1",
-    "type": "faq",
+    "id": "tpl-legacy-course",
+    "name": "Legacy — Course (Converted)",
+    "type": "container",
     "props": {
-      "q": "Question 1?",
-      "a": "Answer 1"
+      "columns": 1,
+      "children": [
+        {
+          "id": "course-h",
+          "type": "heading",
+          "props": {
+            "text": "Course: PMI Certification Training"
+          }
+        },
+        {
+          "id": "course-p",
+          "type": "paragraph",
+          "props": {
+            "text": "PMI Certification Training Course offered by WECLEARN. Includes PMP, PMR and exam preparation."
+          }
+        },
+        {
+          "id": "course-image",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/pmi.png",
+            "alt": "PMI"
+          }
+        },
+        {
+          "id": "course-cta",
+          "type": "button",
+          "props": {
+            "text": "Enroll Now",
+            "href": "/contact"
+          }
+        }
+      ]
     },
-    "createdAt": "2025-12-18T18:09:30.229Z"
+    "thumbnail": "/templates/thumbs/legacy-course.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T00:00:00.000Z"
   },
   {
-    "id": "5a28fc88-5509-4524-b0a2-f8beb44792ca",
-    "name": "FAQ 2",
-    "type": "faq",
+    "id": "tpl-legacy-365",
+    "name": "Legacy — WECLEARN",
+    "type": "container",
     "props": {
-      "q": "Question 2?",
-      "a": "Answer 2"
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-365-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-365-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-365-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-365-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
     },
-    "createdAt": "2025-12-18T18:09:30.229Z"
+    "thumbnail": "/templates/thumbs/tpl-legacy-365.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.089Z"
   },
   {
-    "id": "696a6769-e6cd-41aa-adc6-eb6bfc637ef7",
-    "name": "FAQ 3",
-    "type": "faq",
+    "id": "tpl-legacy-ace-accrd",
+    "name": "Legacy — ACE for US college Credits",
+    "type": "container",
     "props": {
-      "q": "Question 3?",
-      "a": "Answer 3"
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-ace-accrd-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-ace-accrd-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-ace-accrd-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-ace-accrd-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
     },
-    "createdAt": "2025-12-18T18:09:30.229Z"
+    "thumbnail": "/templates/thumbs/tpl-legacy-ace-accrd.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.180Z"
   },
   {
-    "id": "28c480e5-461f-4095-8b7f-f99fbeb560fc",
-    "name": "FAQ 4",
-    "type": "faq",
+    "id": "tpl-legacy-aphri-certification",
+    "name": "Legacy — WECLEARN APHRi-Certification Details",
+    "type": "container",
     "props": {
-      "q": "Question 4?",
-      "a": "Answer 4"
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-aphri-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-aphri-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-aphri-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-aphri-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
     },
-    "createdAt": "2025-12-18T18:09:30.229Z"
+    "thumbnail": "/templates/thumbs/tpl-legacy-aphri-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.187Z"
   },
   {
-    "id": "4828068e-bb2d-4661-9e04-e6ab47a70438",
-    "name": "FAQ 5",
-    "type": "faq",
+    "id": "tpl-legacy-aphri",
+    "name": "Legacy — WECLEARN",
+    "type": "container",
     "props": {
-      "q": "Question 5?",
-      "a": "Answer 5"
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-aphri-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-aphri-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-aphri-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-aphri-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
     },
-    "createdAt": "2025-12-18T18:09:30.229Z"
+    "thumbnail": "/templates/thumbs/tpl-legacy-aphri.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.204Z"
+  },
+  {
+    "id": "tpl-legacy-aphriblog",
+    "name": "Legacy — WECLEARN APHRi-Blog",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-aphriblog-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-aphriblog-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-aphriblog-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-aphriblog-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-aphriblog.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.214Z"
+  },
+  {
+    "id": "tpl-legacy-azure-certification",
+    "name": "Legacy — WECLEARN Azure-Certification Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-azure-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-azure-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-azure-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-azure-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-azure-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.226Z"
+  },
+  {
+    "id": "tpl-legacy-azure",
+    "name": "Legacy — WECLEARN",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-azure-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-azure-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-azure-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-azure-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-azure.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.237Z"
+  },
+  {
+    "id": "tpl-legacy-capm-certification",
+    "name": "Legacy — WECLEARN CAPM-Certification Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-capm-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-capm-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-capm-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-capm-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-capm-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.251Z"
+  },
+  {
+    "id": "tpl-legacy-cdmd-boot",
+    "name": "Legacy — IT Bootcamp",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-cdmd-boot-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cdmd-boot-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-cdmd-boot-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/white flat logo.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cdmd-boot-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-cdmd-boot.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.269Z"
+  },
+  {
+    "id": "tpl-legacy-cdmd-bootcamp",
+    "name": "Legacy — CDMD Bootcamp",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-cdmd-bootcamp-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cdmd-bootcamp-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-cdmd-bootcamp-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cdmd-bootcamp-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-cdmd-bootcamp.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.284Z"
+  },
+  {
+    "id": "tpl-legacy-cdmd-test",
+    "name": "Legacy — CDMD Success Story",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-cdmd-test-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cdmd-test-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-cdmd-test-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cdmd-test-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-cdmd-test.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.297Z"
+  },
+  {
+    "id": "tpl-legacy-cdmd",
+    "name": "Legacy — WECLearn CDMD",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-cdmd-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cdmd-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-cdmd-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cdmd-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-cdmd.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.306Z"
+  },
+  {
+    "id": "tpl-legacy-cips-level-2-certification",
+    "name": "Legacy — WECLEARN CIPS-Level-2-Certification Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-cips-level-2-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cips-level-2-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-cips-level-2-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cips-level-2-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-cips-level-2-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.321Z"
+  },
+  {
+    "id": "tpl-legacy-cips-level-3-certification",
+    "name": "Legacy — WECLEARN CIPS-Level-3-Certification Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-cips-level-3-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cips-level-3-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-cips-level-3-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cips-level-3-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-cips-level-3-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.333Z"
+  },
+  {
+    "id": "tpl-legacy-cips-level-4-certification",
+    "name": "Legacy — WECLEARN CIPS-Level-4-Certification Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-cips-level-4-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cips-level-4-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-cips-level-4-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cips-level-4-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-cips-level-4-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.346Z"
+  },
+  {
+    "id": "tpl-legacy-cips-level-5-certification",
+    "name": "Legacy — WECLEARN CIPS-Level-5-Certification Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-cips-level-5-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cips-level-5-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-cips-level-5-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cips-level-5-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-cips-level-5-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.354Z"
+  },
+  {
+    "id": "tpl-legacy-cips-level-6-certification",
+    "name": "Legacy — WECLEARN CIPS-Level-6-Certification Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-cips-level-6-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cips-level-6-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-cips-level-6-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cips-level-6-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-cips-level-6-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.365Z"
+  },
+  {
+    "id": "tpl-legacy-cips",
+    "name": "Legacy — WECLEARN CIPS",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-cips-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cips-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-cips-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cips-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-cips.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.376Z"
+  },
+  {
+    "id": "tpl-legacy-cipsblog",
+    "name": "Legacy — WECLEARN CIPS-Blog",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-cipsblog-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cipsblog-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-cipsblog-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cipsblog-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-cipsblog.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.388Z"
+  },
+  {
+    "id": "tpl-legacy-cipsinfo",
+    "name": "Legacy — WECLEARN",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-cipsinfo-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cipsinfo-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-cipsinfo-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-cipsinfo-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-cipsinfo.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.401Z"
+  },
+  {
+    "id": "tpl-legacy-confusion-removal",
+    "name": "Legacy — Confusion Removal",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-confusion-removal-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-confusion-removal-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-confusion-removal-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-confusion-removal-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-confusion-removal.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.418Z"
+  },
+  {
+    "id": "tpl-legacy-contact-center-related-courses",
+    "name": "Legacy — WECLEARN",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-contact-center-related-courses-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-contact-center-related-courses-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-contact-center-related-courses-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-contact-center-related-courses-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-contact-center-related-courses.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.429Z"
+  },
+  {
+    "id": "tpl-legacy-contact-center-support-agent",
+    "name": "Legacy — Job Posting - Contact Center Support Agent (CSA)",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-contact-center-support-agent-h",
+          "type": "heading",
+          "props": {
+            "text": "All Courses"
+          }
+        },
+        {
+          "id": "tpl-legacy-contact-center-support-agent-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-contact-center-support-agent-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Courses"
+          }
+        },
+        {
+          "id": "tpl-legacy-contact-center-support-agent-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-contact-center-support-agent.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.437Z"
+  },
+  {
+    "id": "tpl-legacy-courses-cdmd",
+    "name": "Legacy — WECLEARN CDMD",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-courses-cdmd-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-courses-cdmd-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-courses-cdmd-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-courses-cdmd-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-courses-cdmd.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.468Z"
+  },
+  {
+    "id": "tpl-legacy-dcm-certification",
+    "name": "Legacy — WECLEARN Device-Configuration Certification Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-dcm-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-dcm-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-dcm-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-dcm-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-dcm-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.500Z"
+  },
+  {
+    "id": "tpl-legacy-device",
+    "name": "Legacy — WECLEARN",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-device-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-device-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-device-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-device-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-device.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.515Z"
+  },
+  {
+    "id": "tpl-legacy-dynamic-365-certification",
+    "name": "Legacy — WECLEARN Dynamic-365-Certification Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-dynamic-365-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-dynamic-365-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-dynamic-365-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-dynamic-365-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-dynamic-365-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.534Z"
+  },
+  {
+    "id": "tpl-legacy-faq",
+    "name": "Legacy — WECLEARN FAQs",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-faq-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-faq-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-faq-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-faq-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-faq.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.545Z"
+  },
+  {
+    "id": "tpl-legacy-fcdmd-ccs",
+    "name": "Legacy — CDMD™ Fundamentals with Major in Contact Center Support. Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-fcdmd-ccs-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-fcdmd-ccs-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-fcdmd-ccs-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-fcdmd-ccs-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-fcdmd-ccs.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.562Z"
+  },
+  {
+    "id": "tpl-legacy-fcdmd-ts",
+    "name": "Legacy — CDMD™ Fundamentals with Major in Technical Support Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-fcdmd-ts-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-fcdmd-ts-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-fcdmd-ts-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-fcdmd-ts-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-fcdmd-ts.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.595Z"
+  },
+  {
+    "id": "tpl-legacy-fullstack",
+    "name": "Legacy — WECLEARN",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-fullstack-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-fullstack-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-fullstack-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-fullstack-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-fullstack.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.606Z"
+  },
+  {
+    "id": "tpl-legacy-fullstackblog",
+    "name": "Legacy — WECLEARN FullStackDevelopment",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-fullstackblog-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-fullstackblog-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-fullstackblog-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-fullstackblog-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-fullstackblog.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.622Z"
+  },
+  {
+    "id": "tpl-legacy-gphri-certification",
+    "name": "Legacy — WECLEARN GPHRi®-Certification Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-gphri-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-gphri-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-gphri-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-gphri-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-gphri-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.636Z"
+  },
+  {
+    "id": "tpl-legacy-grant-for-hospitality-course",
+    "name": "Legacy — Advanced Hospitality, Tourism, and HACCP",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-grant-for-hospitality-course-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-grant-for-hospitality-course-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-grant-for-hospitality-course-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/white flat logo.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-grant-for-hospitality-course-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-grant-for-hospitality-course.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.654Z"
+  },
+  {
+    "id": "tpl-legacy-hospitality-and-tourism",
+    "name": "Legacy — Hospitality and Toursim",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-hospitality-and-tourism-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-hospitality-and-tourism-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-hospitality-and-tourism-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-hospitality-and-tourism-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-hospitality-and-tourism.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.668Z"
+  },
+  {
+    "id": "tpl-legacy-hrci",
+    "name": "Legacy — WECLEARN HRCi",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-hrci-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-hrci-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-hrci-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-hrci-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-hrci.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.683Z"
+  },
+  {
+    "id": "tpl-legacy-ielts-training-and-exam-facility",
+    "name": "Legacy — IELTS TRAINING",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-ielts-training-and-exam-facility-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-ielts-training-and-exam-facility-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-ielts-training-and-exam-facility-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-ielts-training-and-exam-facility-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-ielts-training-and-exam-facility.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.696Z"
+  },
+  {
+    "id": "tpl-legacy-it-certification",
+    "name": "Legacy — WECLEARN IT-Certification Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-it-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-it-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-it-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-it-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-it-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.721Z"
+  },
+  {
+    "id": "tpl-legacy-its-certification",
+    "name": "Legacy — WECLEARN IT-Certification Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-its-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-its-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-its-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-its-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-its-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.737Z"
+  },
+  {
+    "id": "tpl-legacy-kigali-op",
+    "name": "Legacy — Tech Support Destination",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-kigali-op-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-kigali-op-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \n                                                    Ready to kickstart your career?   \n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-kigali-op-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-kigali-op-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-kigali-op.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.753Z"
+  },
+  {
+    "id": "tpl-legacy-ms-365-certification",
+    "name": "Legacy — WECLEARN MS-365-Certification Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-ms-365-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-ms-365-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-ms-365-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-ms-365-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-ms-365-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.772Z"
+  },
+  {
+    "id": "tpl-legacy-networkblog",
+    "name": "Legacy — WECLEARN Network and Security Blog",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-networkblog-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-networkblog-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-networkblog-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-networkblog-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-networkblog.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.788Z"
+  },
+  {
+    "id": "tpl-legacy-ofqual-accrd",
+    "name": "Legacy — OFQUAL for UK Degree Progression",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-ofqual-accrd-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-ofqual-accrd-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-ofqual-accrd-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-ofqual-accrd-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-ofqual-accrd.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.812Z"
+  },
+  {
+    "id": "tpl-legacy-packages",
+    "name": "Legacy — Packages",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-packages-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-packages-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-packages-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-packages-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-packages.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.819Z"
+  },
+  {
+    "id": "tpl-legacy-part-time-ielts-certified-trainer",
+    "name": "Legacy — Job Posting - IELTS Certified Trainer",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-part-time-ielts-certified-trainer-h",
+          "type": "heading",
+          "props": {
+            "text": "All Courses"
+          }
+        },
+        {
+          "id": "tpl-legacy-part-time-ielts-certified-trainer-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-part-time-ielts-certified-trainer-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Courses"
+          }
+        },
+        {
+          "id": "tpl-legacy-part-time-ielts-certified-trainer-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-part-time-ielts-certified-trainer.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.833Z"
+  },
+  {
+    "id": "tpl-legacy-pfmp-certification",
+    "name": "Legacy — WECLEARN PFMP-Certification Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-pfmp-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pfmp-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-pfmp-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pfmp-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-pfmp-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.853Z"
+  },
+  {
+    "id": "tpl-legacy-pgmp-certification",
+    "name": "Legacy — WECLEARN PGMP-Certification Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-pgmp-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pgmp-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-pgmp-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pgmp-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-pgmp-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.890Z"
+  },
+  {
+    "id": "tpl-legacy-phri-certification",
+    "name": "Legacy — WECLEARN PHRi-Certification Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-phri-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-phri-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-phri-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-phri-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-phri-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.902Z"
+  },
+  {
+    "id": "tpl-legacy-phriblog",
+    "name": "Legacy — WECLEARN PHRi-Blog",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-phriblog-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-phriblog-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-phriblog-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-phriblog-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-phriblog.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.915Z"
+  },
+  {
+    "id": "tpl-legacy-pmi-acp-certification",
+    "name": "Legacy — WECLEARN PMI-ACP Certification Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-pmi-acp-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pmi-acp-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-pmi-acp-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pmi-acp-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-pmi-acp-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.935Z"
+  },
+  {
+    "id": "tpl-legacy-pmi-package",
+    "name": "Legacy — Packages",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-pmi-package-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pmi-package-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-pmi-package-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pmi-package-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-pmi-package.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.963Z"
+  },
+  {
+    "id": "tpl-legacy-pmi-pba-certification",
+    "name": "Legacy — WECLEARN PMI-PBA Certification Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-pmi-pba-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pmi-pba-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-pmi-pba-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pmi-pba-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-pmi-pba-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.970Z"
+  },
+  {
+    "id": "tpl-legacy-pmi-rmp-certification",
+    "name": "Legacy — WECLEARN PMI-RMP Certification Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-pmi-rmp-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pmi-rmp-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-pmi-rmp-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pmi-rmp-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-pmi-rmp-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.979Z"
+  },
+  {
+    "id": "tpl-legacy-pmi-sp-certification",
+    "name": "Legacy — WECLEARN PMI-SP Certifiaction Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-pmi-sp-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pmi-sp-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-pmi-sp-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pmi-sp-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-pmi-sp-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.986Z"
+  },
+  {
+    "id": "tpl-legacy-pmi",
+    "name": "Legacy — WECLEARN PMI",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-pmi-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pmi-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-pmi-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pmi-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-pmi.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:54.999Z"
+  },
+  {
+    "id": "tpl-legacy-pmp-certification",
+    "name": "Legacy — WECLEARN PMP-Certification Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-pmp-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pmp-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-pmp-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pmp-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-pmp-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:55.019Z"
+  },
+  {
+    "id": "tpl-legacy-pmpblog",
+    "name": "Legacy — WECLEARN PMP-Blog",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-pmpblog-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pmpblog-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-pmpblog-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pmpblog-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-pmpblog.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:55.043Z"
+  },
+  {
+    "id": "tpl-legacy-pmr-certification",
+    "name": "Legacy — WECLEARN PMR-Certification Details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-pmr-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pmr-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-pmr-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-pmr-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-pmr-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:55.050Z"
+  },
+  {
+    "id": "tpl-legacy-reportform",
+    "name": "Legacy — CSA KPIs",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-reportform-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-reportform-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-reportform-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-reportform-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-reportform.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:55.067Z"
+  },
+  {
+    "id": "tpl-legacy-skills-gap",
+    "name": "Legacy — Skills Gaps",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-skills-gap-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-skills-gap-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-skills-gap-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-skills-gap-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-skills-gap.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:55.079Z"
+  },
+  {
+    "id": "tpl-legacy-sphri-certification",
+    "name": "Legacy — WECLEARN SPHRi-Certification details",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-sphri-certification-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-sphri-certification-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-sphri-certification-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-sphri-certification-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-sphri-certification.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:55.092Z"
+  },
+  {
+    "id": "tpl-legacy-sphriblog",
+    "name": "Legacy — WECLEARN SPHRi-Blog",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-sphriblog-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-sphriblog-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-sphriblog-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-sphriblog-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-sphriblog.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:55.102Z"
+  },
+  {
+    "id": "tpl-legacy-tech-opp",
+    "name": "Legacy — Tech Support Opportunities",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-tech-opp-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-tech-opp-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-tech-opp-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-tech-opp-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-tech-opp.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:55.133Z"
+  },
+  {
+    "id": "tpl-legacy-technical-support-related-program",
+    "name": "Legacy — WECLEARN CDMD",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-technical-support-related-program-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-technical-support-related-program-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-technical-support-related-program-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-technical-support-related-program-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-technical-support-related-program.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:55.151Z"
+  },
+  {
+    "id": "tpl-legacy-terms-and-conditions",
+    "name": "Legacy — WECLEARN Terms and Conditions",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-terms-and-conditions-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-terms-and-conditions-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-terms-and-conditions-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-terms-and-conditions-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-terms-and-conditions.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:55.160Z"
+  },
+  {
+    "id": "tpl-legacy-uk-cdmd",
+    "name": "Legacy — CDMD UK Progration",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-uk-cdmd-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-uk-cdmd-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-uk-cdmd-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-uk-cdmd-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-uk-cdmd.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:55.167Z"
+  },
+  {
+    "id": "tpl-legacy-uk-fast",
+    "name": "Legacy — University Degree Fast Track",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-uk-fast-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-uk-fast-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-uk-fast-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-uk-fast-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-uk-fast.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:55.199Z"
+  },
+  {
+    "id": "tpl-legacy-uk-level5",
+    "name": "Legacy — Bachelor's Degree preparation course",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-uk-level5-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-uk-level5-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-uk-level5-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-uk-level5-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-uk-level5.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:55.218Z"
+  },
+  {
+    "id": "tpl-legacy-uk-level7",
+    "name": "Legacy — Masters in IT",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-uk-level7-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-uk-level7-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-uk-level7-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-uk-level7-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-uk-level7.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:55.235Z"
+  },
+  {
+    "id": "tpl-legacy-uk-prog",
+    "name": "Legacy — Uk Progression",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-uk-prog-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-uk-prog-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-uk-prog-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-uk-prog-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-uk-prog.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:55.249Z"
+  },
+  {
+    "id": "tpl-legacy-uk-tech-support",
+    "name": "Legacy — Global Tech Support Connection",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-uk-tech-support-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-uk-tech-support-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-uk-tech-support-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-uk-tech-support-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-uk-tech-support.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:55.280Z"
+  },
+  {
+    "id": "tpl-legacy-webinar",
+    "name": "Legacy — WECLEARN",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-webinar-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-webinar-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-webinar-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-webinar-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-webinar.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:55.295Z"
+  },
+  {
+    "id": "tpl-legacy-why-accrd",
+    "name": "Legacy — Why Accreditation?",
+    "type": "container",
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "tpl-legacy-why-accrd-h",
+          "type": "heading",
+          "props": {
+            "text": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-why-accrd-p",
+          "type": "paragraph",
+          "props": {
+            "text": "In the global tech support careers, there's a huge opportunity with our CDMD Program, where we're able to address industry challenges and provide tailored training to bridge skill gaps. \r\n                                                    From remote tech support roles to lucrative opportunities in Microsoft technologies, we prepare individuals for success in this rapidly growing field. \r\n                                                    With salaries ranging from $30,000 to $100,000 USD in the US, and diverse career paths within Microsoft's ecosystem, our program equips participants with the skills and certifications needed to thrive. \r\n                                                    Ready to kickstart your career?   \r\n                                                    Contact us via 📧 Email: Info@weclearn.net or 📞 Phone: 0788191800 to learn more."
+          }
+        },
+        {
+          "id": "tpl-legacy-why-accrd-img",
+          "type": "image",
+          "props": {
+            "src": "/uploads/old/Weclearn.png",
+            "alt": "All Certifications"
+          }
+        },
+        {
+          "id": "tpl-legacy-why-accrd-btn",
+          "type": "button",
+          "props": {
+            "text": "Contact us",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    "thumbnail": "/templates/thumbs/tpl-legacy-why-accrd.svg",
+    "cssHref": "/templates/weclearn.css",
+    "createdAt": "2025-12-19T15:55:55.304Z"
   }
 ]

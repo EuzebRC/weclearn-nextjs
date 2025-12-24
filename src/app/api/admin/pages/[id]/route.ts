@@ -32,7 +32,7 @@ export async function PATCH(req: any, { params }: any) {
   const { id } = await params;
   try {
     const body = await req.json();
-    const { name, slug, status } = body || {};
+    const { name, slug, status, design } = body || {};
     try {
       const supabase = getSupabaseServer();
       if (supabase) {
@@ -47,7 +47,7 @@ export async function PATCH(req: any, { params }: any) {
         return NextResponse.json({ page: data });
       }
 
-      const page = await localDb.updatePage(id, { name, slug, status });
+      const page = await localDb.updatePage(id, { name, slug, status, design });
 
       // keep search index in sync for local DB (sqlite search_keywords table)
       try {
@@ -77,6 +77,27 @@ export async function PATCH(req: any, { params }: any) {
       if (msg.includes('not found')) return NextResponse.json({ error: msg }, { status: 404 });
       return NextResponse.json({ error: msg }, { status: 400 });
     }
+  } catch (err: any) {
+    return NextResponse.json({ error: err.message || String(err) }, { status: 500 });
+  }
+}
+
+// DELETE /api/admin/pages/[id] - delete page and its sections
+export async function DELETE(req: any, { params }: any) {
+  const { id } = await params;
+  try {
+    const supabase = getSupabaseServer();
+    if (supabase) {
+      // delete sections first
+      const { error: e1 } = await supabase.from('page_sections').delete().eq('page_id', id);
+      if (e1) return NextResponse.json({ error: e1.message }, { status: 500 });
+      const { error: e2 } = await supabase.from('pages').delete().eq('id', id);
+      if (e2) return NextResponse.json({ error: e2.message }, { status: 500 });
+      return NextResponse.json({ success: true });
+    }
+
+    await localDb.deletePage(id);
+    return NextResponse.json({ success: true });
   } catch (err: any) {
     return NextResponse.json({ error: err.message || String(err) }, { status: 500 });
   }

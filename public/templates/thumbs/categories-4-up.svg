@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#eef2ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#ffffff" />
+  <text x="60" y="80" font-family="Inter, Arial" font-size="28" font-weight="700" fill="#0f172a">Categories of subject to explore</text>
+  <text x="60" y="112" font-family="Inter, Arial" font-size="14" fill="#334155">Explore categories of subjects and learn from certified experts.</text>
+
+  <!-- four cards -->
+  <g transform="translate(60,160)">
+    <rect x="0" y="0" width="250" height="360" rx="12" ry="12" fill="url(#g)" stroke="#e6eef7" />
+    <rect x="10" y="-6" width="120" height="56" rx="12" fill="#06b6d4" />
+    <rect x="270" y="0" width="250" height="360" rx="12" ry="12" fill="url(#g)" stroke="#e6eef7" />
+    <rect x="280" y="-6" width="120" height="56" rx="12" fill="#06b6d4" />
+    <rect x="540" y="0" width="250" height="360" rx="12" ry="12" fill="url(#g)" stroke="#e6eef7" />
+    <rect x="550" y="-6" width="120" height="56" rx="12" fill="#06b6d4" />
+    <rect x="810" y="0" width="250" height="360" rx="12" ry="12" fill="url(#g)" stroke="#e6eef7" />
+    <rect x="820" y="-6" width="120" height="56" rx="12" fill="#06b6d4" />
+
+    <g fill="#0f172a" font-family="Inter, Arial" font-size="14" font-weight="700">
+      <text x="26" y="34">PMI® Professional Course</text>
+      <text x="296" y="34">HRCI® Professional Course</text>
+      <text x="566" y="34">CIPS® Professional Course</text>
+      <text x="836" y="34">CDMD™ Professional Course</text>
+    </g>
+
+    <g fill="#0f172a" font-family="Inter, Arial" font-size="12">
+      <text x="26" y="80">• PMP®</text>
+      <text x="26" y="100">• PMR®</text>
+      <text x="26" y="120">• Exam Preparation</text>
+      <text x="296" y="80">• gPHR®</text>
+      <text x="296" y="100">• PHRi™</text>
+      <text x="296" y="120">• SPHRi™</text>
+      <text x="566" y="80">• Level 2</text>
+      <text x="566" y="100">• Level 3</text>
+      <text x="566" y="120">• Level 4</text>
+      <text x="836" y="80">• CDMD™ Fundamentals</text>
+      <text x="836" y="100">• Exam Preparation</text>
+    </g>
+
+    <g>
+      <rect x="90" y="290" width="80" height="28" rx="14" fill="#06b6d4" />
+      <rect x="360" y="290" width="80" height="28" rx="14" fill="#06b6d4" />
+      <rect x="630" y="290" width="80" height="28" rx="14" fill="#06b6d4" />
+      <rect x="900" y="290" width="80" height="28" rx="14" fill="#06b6d4" />
+    </g>
+  </g>
+</svg>

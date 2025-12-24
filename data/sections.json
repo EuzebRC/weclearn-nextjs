@@ -1,1 +1,540 @@
-[]
+[
+  {
+    "id": "82228cbe-d127-40ef-b5f3-c6d5a7a6a073",
+    "pageId": "undefined",
+    "type": "image",
+    "order": 0,
+    "props": {
+      "src": "/images/brand/placeholder.png",
+      "alt": "",
+      "align": "center"
+    },
+    "createdAt": "2025-12-18T19:36:43.204Z",
+    "updatedAt": "2025-12-18T19:36:43.204Z"
+  },
+  {
+    "id": "f144ab27-e519-41fd-a446-1639ad69f5e7",
+    "pageId": "undefined",
+    "type": "twoColumn",
+    "order": 1,
+    "props": {
+      "left": "Left content",
+      "right": "Right content"
+    },
+    "createdAt": "2025-12-18T19:46:30.330Z",
+    "updatedAt": "2025-12-18T19:46:30.330Z"
+  },
+  {
+    "id": "0d8330a8-4b4c-4332-8eae-cbbb876a629c",
+    "pageId": "undefined",
+    "type": "heading",
+    "order": 2,
+    "props": {
+      "text": "Heading",
+      "align": "left"
+    },
+    "createdAt": "2025-12-18T19:51:52.874Z",
+    "updatedAt": "2025-12-18T19:51:52.874Z"
+  },
+  {
+    "id": "8f77766c-4f70-4b2c-b1e6-14378a0170a9",
+    "pageId": "568374c5-e309-4f19-81c1-fbffc152c991",
+    "type": "heading",
+    "order": 0,
+    "props": {},
+    "createdAt": "2025-12-18T19:56:55.368Z",
+    "updatedAt": "2025-12-18T19:56:55.368Z"
+  },
+  {
+    "id": "5a0e6bf2-5e2d-462c-9ce1-9c5c88a062d5",
+    "pageId": "568374c5-e309-4f19-81c1-fbffc152c991",
+    "type": "paragraph",
+    "order": 1,
+    "props": {},
+    "createdAt": "2025-12-18T19:56:55.511Z",
+    "updatedAt": "2025-12-18T19:56:55.511Z"
+  },
+  {
+    "id": "d4b0789a-5dcf-448a-a29e-1d4326c1c841",
+    "pageId": "568374c5-e309-4f19-81c1-fbffc152c991",
+    "type": "image",
+    "order": 2,
+    "props": {},
+    "createdAt": "2025-12-18T19:56:55.576Z",
+    "updatedAt": "2025-12-18T19:56:55.576Z"
+  },
+  {
+    "id": "52988160-50ec-48ef-b28d-78117e533639",
+    "pageId": "568374c5-e309-4f19-81c1-fbffc152c991",
+    "type": "twoColumn",
+    "order": 3,
+    "props": {},
+    "createdAt": "2025-12-18T19:56:55.642Z",
+    "updatedAt": "2025-12-18T19:56:55.642Z"
+  },
+  {
+    "id": "30666cd0-8b58-45a5-aaeb-9683c87d5986",
+    "pageId": "568374c5-e309-4f19-81c1-fbffc152c991",
+    "type": "spacer",
+    "order": 4,
+    "props": {},
+    "createdAt": "2025-12-18T19:56:55.719Z",
+    "updatedAt": "2025-12-18T19:56:55.719Z"
+  },
+  {
+    "id": "67f17e3f-9ba3-456f-acc9-87a007787c4c",
+    "pageId": "568374c5-e309-4f19-81c1-fbffc152c991",
+    "type": "testimonialsMarquee",
+    "order": 5,
+    "props": {},
+    "createdAt": "2025-12-18T19:56:55.778Z",
+    "updatedAt": "2025-12-18T19:56:55.778Z"
+  },
+  {
+    "id": "fb318f79-05fa-42ba-a249-ec5e83a37531",
+    "pageId": "568374c5-e309-4f19-81c1-fbffc152c991",
+    "type": "hero",
+    "order": 6,
+    "props": {},
+    "createdAt": "2025-12-18T19:56:55.845Z",
+    "updatedAt": "2025-12-18T19:56:55.845Z"
+  },
+  {
+    "id": "356a2598-30bc-443d-829b-f5c4b226ac8c",
+    "pageId": "568374c5-e309-4f19-81c1-fbffc152c991",
+    "type": "heading",
+    "order": 7,
+    "props": {},
+    "createdAt": "2025-12-18T19:57:19.331Z",
+    "updatedAt": "2025-12-18T19:57:19.331Z"
+  },
+  {
+    "id": "fb7d84f6-cca7-4c70-80aa-176943ebdb3e",
+    "pageId": "568374c5-e309-4f19-81c1-fbffc152c991",
+    "type": "paragraph",
+    "order": 8,
+    "props": {},
+    "createdAt": "2025-12-18T19:57:19.582Z",
+    "updatedAt": "2025-12-18T19:57:19.582Z"
+  },
+  {
+    "id": "8cfc87cf-3495-40b4-8e3a-14c405bf0d20",
+    "pageId": "568374c5-e309-4f19-81c1-fbffc152c991",
+    "type": "image",
+    "order": 9,
+    "props": {},
+    "createdAt": "2025-12-18T19:57:19.778Z",
+    "updatedAt": "2025-12-18T19:57:19.778Z"
+  },
+  {
+    "id": "496da734-3ab2-4c09-a739-b3cc8ec4afb8",
+    "pageId": "568374c5-e309-4f19-81c1-fbffc152c991",
+    "type": "twoColumn",
+    "order": 10,
+    "props": {},
+    "createdAt": "2025-12-18T19:57:19.875Z",
+    "updatedAt": "2025-12-18T19:57:19.875Z"
+  },
+  {
+    "id": "cbb8cf99-cf6c-4a48-bb3d-f9e965e95111",
+    "pageId": "568374c5-e309-4f19-81c1-fbffc152c991",
+    "type": "spacer",
+    "order": 11,
+    "props": {},
+    "createdAt": "2025-12-18T19:57:19.965Z",
+    "updatedAt": "2025-12-18T19:57:19.965Z"
+  },
+  {
+    "id": "83936635-f31f-47f5-b3ef-bdd96dd2b75e",
+    "pageId": "568374c5-e309-4f19-81c1-fbffc152c991",
+    "type": "testimonialsMarquee",
+    "order": 12,
+    "props": {},
+    "createdAt": "2025-12-18T19:57:20.057Z",
+    "updatedAt": "2025-12-18T19:57:20.057Z"
+  },
+  {
+    "id": "fbcf982e-3c26-4330-83de-d6f3e34177c0",
+    "pageId": "568374c5-e309-4f19-81c1-fbffc152c991",
+    "type": "hero",
+    "order": 13,
+    "props": {},
+    "createdAt": "2025-12-18T19:57:20.186Z",
+    "updatedAt": "2025-12-18T19:57:20.186Z"
+  },
+  {
+    "id": "b0e546a1-a526-494b-a8c0-b7394f14e71a",
+    "pageId": "undefined",
+    "type": "heading",
+    "order": 3,
+    "props": {
+      "text": "Heading",
+      "align": "left"
+    },
+    "createdAt": "2025-12-18T19:58:45.201Z",
+    "updatedAt": "2025-12-18T19:58:45.201Z"
+  },
+  {
+    "id": "78c424be-ddf0-4fde-b1c3-b373ef477c7c",
+    "pageId": "83f5eb7f-4074-40e0-9f83-d638e123b208",
+    "type": "heading",
+    "order": 0,
+    "props": {
+      "text": "Heading",
+      "align": "left"
+    },
+    "createdAt": "2025-12-18T20:09:10.627Z",
+    "updatedAt": "2025-12-18T20:09:10.627Z"
+  },
+  {
+    "id": "35c6557c-df93-4b10-9ba1-c3c5fe5a3034",
+    "pageId": "83f5eb7f-4074-40e0-9f83-d638e123b208",
+    "type": "paragraph",
+    "order": 1,
+    "props": {
+      "text": "Paragraph body text"
+    },
+    "createdAt": "2025-12-18T20:28:50.759Z",
+    "updatedAt": "2025-12-18T20:28:50.759Z"
+  },
+  {
+    "id": "0bc24574-6d4c-415c-a855-e043c16240a8",
+    "pageId": "0d48fac2-052b-47df-a0cb-983f95b093ce",
+    "type": "testimonialsMarquee",
+    "order": 8,
+    "props": {
+      "items": [
+        {
+          "quote": "Great experience",
+          "name": "A User",
+          "role": "Student",
+          "stars": 5
+        }
+      ]
+    },
+    "createdAt": "2025-12-19T03:52:01.563Z",
+    "updatedAt": "2025-12-19T03:52:01.563Z"
+  },
+  {
+    "id": "5d4d31ab-9fc3-4b1f-a37d-28153d74b537",
+    "pageId": "0d48fac2-052b-47df-a0cb-983f95b093ce",
+    "type": "hero",
+    "order": 1,
+    "props": {
+      "badge": "🚀 Welcome to WECLEARN • Worldwide E-Learning Campus",
+      "headline": "The best E‑Learning &\nCertification Platform.",
+      "subtitle": "Discover endless learning possibilities with us. From UK degree progression through vocationally related pathways to professional certifications like PMP, PHRi, CIPS, and IT courses, we’re your gateway to educational excellence.",
+      "primaryCtaText": "Explore Certifications",
+      "primaryCtaHref": "/courses",
+      "secondaryCtaText": "Tech Support Opportunities",
+      "secondaryCtaHref": "/tech-suport",
+      "imageSrc": "/uploads/courses/profile-1766152466483.png",
+      "stats": [
+        {
+          "value": "73+",
+          "label": "Legacy site pages"
+        },
+        {
+          "value": "4",
+          "label": "Certification tracks"
+        },
+        {
+          "value": "100%",
+          "label": "Mobile-first redesign"
+        }
+      ],
+      "paddingPx": 0,
+      "verticalAlign": "top",
+      "showText": true,
+      "title": "The best E-Learing & Certification Platform",
+      "imageBorderRadius": 22,
+      "imageBoxShadow": "0px 7px 29px 0px rgba(100, 100, 111, 0.2) ",
+      "primaryBtnColor": "white",
+      "primaryBtnBg": "var(--main-color)",
+      "primaryBtnPaddingTop": 10,
+      "primaryBtnPaddingRight": 20,
+      "primaryBtnPaddingBottom": 10,
+      "primaryBtnPaddingLeft": 20,
+      "primaryBtnBorderColor": "#00b0f0",
+      "primaryBtnBorderWidth": 2,
+      "primaryBtnBorderRadius": 10,
+      "secondaryBtnColor": "var(--main-color)",
+      "secondaryBtnBorderColor": "#00b0f0",
+      "secondaryBtnBorderWidth": 2,
+      "secondaryBtnBorderRadius": 10,
+      "secondaryBtnPaddingTop": 10,
+      "secondaryBtnPaddingRight": 20,
+      "secondaryBtnPaddingBottom": 10,
+      "secondaryBtnPaddingLeft": 20
+    },
+    "createdAt": "2025-12-19T10:29:26.478Z",
+    "updatedAt": "2025-12-19T13:57:14.495Z"
+  },
+  {
+    "id": "8e50185a-2d2e-4cb8-9ef9-b1d0d14b815e",
+    "pageId": "0d48fac2-052b-47df-a0cb-983f95b093ce",
+    "type": "container",
+    "order": 7,
+    "props": {
+      "columns": 1,
+      "children": [
+        {
+          "id": "c_mjcycmauqomwks",
+          "type": "container",
+          "props": {
+            "columns": 3,
+            "cardMinWidth": 260,
+            "children": [
+              {
+                "id": "c_mjcycmaunu23rs",
+                "type": "container",
+                "props": {
+                  "columns": 1,
+                  "children": [
+                    {
+                      "id": "c_mjcycmauye6vvh",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "Customer Support",
+                        "bgColor": "",
+                        "textColor": "#ffffff",
+                        "padding": "small",
+                        "margin": "0px 0px 0px 0px",
+                        "align": "left"
+                      }
+                    },
+                    {
+                      "id": "c_mjcycmauzvdodg",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "Our Customer Support Agents are equipped with skills to uphold our clients inquiries. We support customers in using different technologies.",
+                        "textColor": "#ffffff",
+                        "margin": "0px 0px 0px 0px"
+                      }
+                    },
+                    {
+                      "id": "c_mjcycmau67rjij",
+                      "type": "button",
+                      "props": {
+                        "text": "Read More",
+                        "href": "#",
+                        "textColor": "#ffffff",
+                        "bgColor": "",
+                        "borderWidth": 2,
+                        "borderColor": "#ffffff",
+                        "padding": "10px 20px 10px 20px",
+                        "margin": "0px 0px 50px 20px",
+                        "verticalAlign": "center",
+                        "align": "center",
+                        "hoverBgColor": "",
+                        "hoverTextColor": "#000000",
+                        "transition": "all .3s ease",
+                        "animationDurationSec": 3,
+                        "animation": "slideUp"
+                      }
+                    }
+                  ],
+                  "textColor": "#111827",
+                  "bgColor": "#00b0f0",
+                  "paddingPx": 10,
+                  "verticalAlign": "top",
+                  "borderRadius": 8,
+                  "borderWidth": 3,
+                  "fontFamily": "Roboto, sans-serif"
+                }
+              },
+              {
+                "id": "c_mjcycmaulwjoap",
+                "type": "container",
+                "props": {
+                  "columns": 1,
+                  "children": [
+                    {
+                      "id": "c_mjcycmauxaz5ul",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "Setting Appointments",
+                        "bgColor": "#ec0a86",
+                        "textColor": "#ffffff",
+                        "padding": "small"
+                      }
+                    },
+                    {
+                      "id": "c_mjcycmaubh1az6",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "Our Customer Support Agents will be responsible for identifying potential clients, reaching them, and scheduling an appointment for a follow-up visit, either in person or via telephone or via videoconferencing."
+                      }
+                    },
+                    {
+                      "id": "c_mjcycmaugi1qw6",
+                      "type": "button",
+                      "props": {
+                        "text": "Read More",
+                        "href": "#"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "c_mjcycmauhe09q6",
+                "type": "container",
+                "props": {
+                  "columns": 1,
+                  "children": [
+                    {
+                      "id": "c_mjcycmaudtawlu",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "Social Media",
+                        "bgColor": "#ec0a86",
+                        "textColor": "#ffffff",
+                        "padding": "small"
+                      }
+                    },
+                    {
+                      "id": "c_mjcycmaupmx7zz",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "The expertise and time required to run social campaigns involves more than what most companies can handle in-house. We are capable to handle this in your best interest."
+                      }
+                    },
+                    {
+                      "id": "c_mjcycmauujquc8",
+                      "type": "button",
+                      "props": {
+                        "text": "Read More",
+                        "href": "#"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "c_mjcycmauar8vh5",
+                "type": "container",
+                "props": {
+                  "columns": 1,
+                  "children": [
+                    {
+                      "id": "c_mjcycmau6cpy9s",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "Front end Development",
+                        "bgColor": "#ec0a86",
+                        "textColor": "#ffffff",
+                        "padding": "small"
+                      }
+                    },
+                    {
+                      "id": "c_mjcycmaucsdnzv",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "we are capable of visualizing your ideas to a well organized message that answers all questions from your audience."
+                      }
+                    },
+                    {
+                      "id": "c_mjcycmau6l6jkc",
+                      "type": "button",
+                      "props": {
+                        "text": "Read More",
+                        "href": "#"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "c_mjcycmau0hz2yt",
+                "type": "container",
+                "props": {
+                  "columns": 1,
+                  "children": [
+                    {
+                      "id": "c_mjcycmaudyuyaz",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "VOIP Calls & Office Solutions",
+                        "bgColor": "#ec0a86",
+                        "textColor": "#ffffff",
+                        "padding": "small"
+                      }
+                    },
+                    {
+                      "id": "c_mjcycmaup43ib4",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "Our Customer Support Agents are available 24/7 to handle your calls. We also provide reliable VOIP services to support your communication needs."
+                      }
+                    },
+                    {
+                      "id": "c_mjcycmaulivwxh",
+                      "type": "button",
+                      "props": {
+                        "text": "Read More",
+                        "href": "#"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "id": "c_mjcycmau0rbx6q",
+                "type": "container",
+                "props": {
+                  "columns": 1,
+                  "children": [
+                    {
+                      "id": "c_mjcycmaukjb2vm",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "Back end Development",
+                        "bgColor": "#111014",
+                        "textColor": "#ffffff",
+                        "padding": "small"
+                      }
+                    },
+                    {
+                      "id": "c_mjcycmauxehlt3",
+                      "type": "paragraph",
+                      "props": {
+                        "text": "Through our developers, we create lifetime solutions that modernize your working system and make your work easier."
+                      }
+                    },
+                    {
+                      "id": "c_mjcycmau6tonzi",
+                      "type": "button",
+                      "props": {
+                        "text": "See More",
+                        "href": "#"
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "rows": 3
+          }
+        }
+      ],
+      "rows": 2
+    },
+    "createdAt": "2025-12-19T14:16:04.498Z",
+    "updatedAt": "2025-12-19T14:30:52.140Z"
+  },
+  {
+    "id": "a7021399-30f2-4e26-83ec-93b5b6159d9b",
+    "pageId": "0d48fac2-052b-47df-a0cb-983f95b093ce",
+    "type": "heading",
+    "order": 6,
+    "props": {
+      "text": "Our Services",
+      "align": "center",
+      "padding": "small",
+      "maxWidth": "wide"
+    },
+    "createdAt": "2025-12-19T14:22:49.061Z",
+    "updatedAt": "2025-12-19T14:31:41.680Z"
+  }
+]

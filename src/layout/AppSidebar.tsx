@@ -37,6 +37,14 @@ const navItems: NavItem[] = [
     ],
   },
   {
+    icon: <BoxCubeIcon />,
+    name: 'Templates',
+    subItems: [
+      { name: 'All Templates', path: '/admin/templates' },
+      { name: 'New Template', path: '/admin/templates/new' },
+    ],
+  },
+  {
     icon: <PageIcon />,
     name: 'Courses',
     subItems: [

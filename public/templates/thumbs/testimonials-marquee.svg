@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200">
+  <rect width="100%" height="100%" fill="#8b5cf6" rx="8" />
+  <rect x="16" y="22" width="288" height="18" fill="#fff" rx="4" opacity="0.95" />
+  <g fill="#fff" opacity="0.9">
+    <rect x="20" y="54" width="280" height="12" rx="4" />
+    <rect x="20" y="74" width="220" height="12" rx="4" />
+  </g>
+  <text x="16" y="160" fill="#fff" font-size="14">Testimonials</text>
+</svg>

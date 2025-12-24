@@ -1,5 +1,6 @@
 import Navbar from '@/components/site/Navbar';
 import SectionRenderer from '@/components/SectionRenderer';
+import Script from 'next/script';
 import localDb from '@/lib/localDb';
 import { getSupabaseServer } from '@/lib/supabaseServer';
 import { notFound } from 'next/navigation';
@@ -25,6 +26,15 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
 
   return (
     <>
+      {page?.design?.importedTemplateCss && (
+        <Script
+          id={`imported-template-css-${page.id}`}
+          strategy="beforeInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `;(function(){try{var href=${JSON.stringify(page.design.importedTemplateCss)}; if(!document.querySelector('link[data-imported-template][href="'+href+'"]')){var l=document.createElement('link'); l.rel='stylesheet'; l.href=href; l.setAttribute('data-imported-template','${page.id}'); document.head.appendChild(l);}}catch(e){} })();`,
+          }}
+        />
+      )}
       <Navbar />
       <main className="min-h-[70vh] bg-white">
         {sections.length === 0 ? (

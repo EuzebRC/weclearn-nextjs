@@ -1,0 +1,7 @@
+/* Services 6-card visual helper */
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem}
+.services-card{padding:2.5rem;border-radius:8px;background:#ec0a86;color:#fff;display:flex;flex-direction:column;justify-content:space-between;min-height:300px}
+.services-card.dark{background:#111014}
+.services-card h3{font-size:1.125rem;margin:0 0 1rem;font-weight:700}
+.services-card p{flex:1;color:rgba(255,255,255,0.92);margin:0 0 1rem}
+.services-card .btn{display:inline-block;padding:10px 18px;border-radius:8px;background:transparent;color:#fff;border:1px solid rgba(255,255,255,0.2);text-decoration:none}

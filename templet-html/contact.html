@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Contact — WECLEARN</title>
+  <link rel="icon" href="images/favicon.svg"/><link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<div class="bg-accent"></div><div class="bg-accent2"></div>
+<header class="navbar">
+    <div class="container">
+      <div class="nav-row">
+        <a class="brand" href="#">
+          <img src="images/logo.svg" alt="WECLEARN"/>
+        </a>
+
+        <div class="cat-wrap">
+          <button class="cat-btn" data-cat-btn>All Certifications</button>
+          <div class="mega" data-mega>
+            <div class="mega-grid">
+              <div class="mega-list">
+                <a class="mega-item" href="#"><b>PMI Certifications</b><span>PMP®, CAPM®, PMI-ACP®</span></a>
+                <a class="mega-item" href="#"><b>HRCI Certifications</b><span>PHRi®, SPHRi®</span></a>
+                <a class="mega-item" href="#"><b>CIPS Certifications</b><span>Procurement & Supply</span></a>
+                <a class="mega-item" href="#"><b>CDMD™ Certifications</b><span>Contact Center Support</span></a>
+              </div>
+              <div class="mega-panel">
+                <h3 style="margin:0 0 8px">Browse programs</h3>
+                <p style="margin:0;color:var(--muted);line-height:1.7">
+                  Choose a certification track on the left. This mega menu will later be editable from the Admin panel.
+                </p>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px">
+                  <a class="btn ghost" href="#categories">Explore categories</a>
+                  <a class="btn ghost" href="#stories">Success stories</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+          </svg>
+          <input placeholder="Search courses, certifications..." />
+        </div>
+
+        <div class="nav-actions">
+          <a class="nav-link" href="#categories">Courses</a>
+          <a class="btn primary" href="#categories">Explore Certifications</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+<div class="subnav" data-section="subnav">
+  <div class="container">
+    <div class="subnav-row">
+      <a href="index.html" class="active">Home</a>
+
+      <div class="subnav-item">
+        <a href="certifications.html">Certifications <span class="caret">▾</span></a>
+        <div class="subnav-drop">
+          <a href="certifications.html#pmi">PMI Track <small>PMP®, CAPM®, PMI-PBA®</small></a>
+          <a href="certifications.html#hrci">HRCI Track <small>PHRi®, SPHRi®</small></a>
+          <a href="certifications.html#cips">CIPS Track <small>Procurement & Supply</small></a>
+          <a href="certifications.html#cdmd">CDMD™ Track <small>Tech Support</small></a>
+        </div>
+      </div>
+
+      <div class="subnav-item">
+        <a href="courses.html">Courses <span class="caret">▾</span></a>
+        <div class="subnav-drop">
+          <a href="courses.html#cdmd">CDMD™ Courses <small>Bootcamp + pathways</small></a>
+          <a href="courses.html#it">IT Programs <small>Technical support programs</small></a>
+          <a href="courses.html#exam">Exam Prep <small>IELTS & certifications</small></a>
+        </div>
+      </div>
+
+      <a href="tech-opp.html">Tech Opportunities</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html">FAQ</a>
+      <a href="index.html#stories">Success Stories</a>
+    </div>
+  </div>
+</div>
+
+<section class="section" data-section="contactHero">
+  <div class="container">
+    <h2>Contact</h2>
+    <p class="sub">Talk to an advisor — we’ll help you choose the right program and next steps.</p>
+
+    <div style="margin-top:18px; display:grid; grid-template-columns: 1fr 1fr; gap:18px; align-items:start">
+      <div style="background:#fff;border:1px solid rgba(15,23,42,.08);border-radius:18px; padding:18px; box-shadow:0 14px 28px rgba(2,8,23,.06)" data-section="contactDetails">
+        <h3 style="margin:0 0 10px">Reach us</h3>
+        <p class="sub" style="margin:0">📧 Email: <b>info@weclearn.net</b></p>
+        <p class="sub" style="margin:0">📞 Phone: <b>0788191800</b></p>
+        <div style="margin-top:14px">
+          <img src="images/legacy/rda.png" alt="Accreditation" style="max-width:220px; opacity:.95"/>
+        </div>
+        <p class="sub" style="margin-top:14px">You can also use the form to request a call back.</p>
+      </div>
+
+      <div style="background:#fff;border:1px solid rgba(15,23,42,.08);border-radius:18px; padding:18px; box-shadow:0 14px 28px rgba(2,8,23,.06)" data-section="contactForm">
+        <h3 style="margin:0 0 10px">Request a callback</h3>
+        <form onsubmit="event.preventDefault(); alert('Thanks! We received your request. (Demo only)');">
+          <div style="display:grid; gap:10px">
+            <input required placeholder="Full name" style="padding:12px 14px;border:1px solid rgba(15,23,42,.12);border-radius:12px;outline:none"/>
+            <input required placeholder="Email" type="email" style="padding:12px 14px;border:1px solid rgba(15,23,42,.12);border-radius:12px;outline:none"/>
+            <input required placeholder="Phone" style="padding:12px 14px;border:1px solid rgba(15,23,42,.12);border-radius:12px;outline:none"/>
+            <select style="padding:12px 14px;border:1px solid rgba(15,23,42,.12);border-radius:12px;outline:none">
+              <option>PMI Track</option><option>HRCI Track</option><option>CIPS Track</option><option>CDMD Track</option><option>Other</option>
+            </select>
+            <textarea placeholder="Message (optional)" rows="4" style="padding:12px 14px;border:1px solid rgba(15,23,42,.12);border-radius:12px;outline:none"></textarea>
+            <button class="btn primary" type="submit" style="justify-content:center">Submit</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="footer" data-section="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo-row">
+            <img src="images/logo.svg" alt="WECLEARN"/>
+          </div>
+          <p style="margin:12px 0 0; line-height:1.7">
+            WECLEARN helps you grow through certifications, practical learning, and career support — online and face-to-face.
+          </p>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:12px">
+            <img src="images/partner-1.svg" alt="Partner" style="height:40px"/>
+            <img src="images/partner-2.svg" alt="Partner" style="height:40px"/>
+            <img src="images/partner-3.svg" alt="Partner" style="height:40px"/>
+            <img src="images/partner-4.svg" alt="Partner" style="height:40px"/>
+          </div>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <div style="display:grid; gap:10px">
+            <a href="#categories">Certifications</a>
+            <a href="#stories">Success stories</a>
+            <a href="#">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <div style="display:grid; gap:10px">
+            <a href="#">Help center</a>
+            <a href="#">Privacy</a>
+            <a href="#">Terms</a>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top:18px; font-size:12px; opacity:.9">© <span id="y"></span> WECLEARN. All rights reserved.</div>
+    </div>
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>

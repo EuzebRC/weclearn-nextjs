@@ -33,7 +33,9 @@ export default async function CoursesPage({ searchParams }: { searchParams: { q?
       <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {courses.map((c) => {
           const paid = !!c.is_paid;
-          const price = paid ? (isLoggedIn ? `${c.currency} ${(c.price_cents / 100).toLocaleString()}` : 'Price locked') : 'Free';
+          const amount = c.price_cents / 100;
+          const formatted = new Intl.NumberFormat('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 2 }).format(amount);
+          const price = paid ? (isLoggedIn ? `${c.currency} ${formatted}` : 'Price locked') : 'Free';
 
           return (
             <Link key={c.id} href={`/courses/${c.slug}`} className="rounded-3xl border bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">

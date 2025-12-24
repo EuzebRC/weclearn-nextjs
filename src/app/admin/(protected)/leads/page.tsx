@@ -71,7 +71,7 @@ export default async function AdminLeadsPage() {
                       <span className="line-clamp-2 max-w-[360px]">{l.message ?? '—'}</span>
                     </td>
                     <td className="px-4 py-3 text-slate-600 dark:text-slate-300">
-                      {new Date(l.created_at).toLocaleString()}
+                      {new Date(l.created_at).toLocaleString('en-US')}
                     </td>
                   </tr>
                 ))

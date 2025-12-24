@@ -22,8 +22,19 @@ export async function PATCH(req: any, { params }: any) {
         return NextResponse.json({ section: data });
       }
 
-      const section = await localDb.updateSection(sectionId, { props, order, type });
-      return NextResponse.json({ section });
+      try {
+        const section = await localDb.updateSection(sectionId, { props, order, type });
+        return NextResponse.json({ section });
+      } catch (e: any) {
+        try {
+          const all = await localDb.readJson('sections', [] as any[]);
+          // eslint-disable-next-line no-console
+          console.error('localDb.updateSection failed for id:', sectionId, 'existing section ids:', (all || []).map((s: any) => s.id));
+        } catch (e2) {
+          // ignore
+        }
+        throw e;
+      }
     } catch (inner: any) {
       return NextResponse.json({ error: inner?.message || String(inner) }, { status: 400 });
     }

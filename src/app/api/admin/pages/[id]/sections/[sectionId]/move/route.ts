@@ -6,7 +6,8 @@ import { getSupabaseServer } from '@/lib/supabaseServer';
 
 // POST /api/admin/pages/[id]/sections/[sectionId]/move
 export async function POST(req: any, { params }: any) {
-  const { sectionId } = await params;
+  const paramsObj = await params;
+  const { sectionId, id: pageId } = paramsObj;
   try {
     const body = await req.json();
     const { direction } = body || {};
@@ -16,7 +17,7 @@ export async function POST(req: any, { params }: any) {
       const supabase = getSupabaseServer();
       if (supabase) {
         // load sections for this page
-        const { data: sections, error } = await supabase.from('page_sections').select('*').order('order', { ascending: true }).eq('page_id', (params as any).id);
+        const { data: sections, error } = await supabase.from('page_sections').select('*').order('order', { ascending: true }).eq('page_id', pageId);
         if (error) return NextResponse.json({ error: error.message }, { status: 400 });
         const idx = (sections || []).findIndex((s: any) => s.id === sectionId);
         if (idx === -1) return NextResponse.json({ error: 'section not found in page' }, { status: 400 });

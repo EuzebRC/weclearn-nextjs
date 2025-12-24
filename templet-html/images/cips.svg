@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80">
+    <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00A0E9"/><stop offset="1" stop-color="#3AD6FF"/></linearGradient></defs>
+    <rect width="80" height="80" rx="18" fill="url(#g)"/>
+    <text x="40" y="48" text-anchor="middle" font-family="Segoe UI, Arial" font-size="20" font-weight="800" fill="#fff">CIPS</text>
+    </svg>

@@ -9,7 +9,9 @@ export function ToastProvider({ children }: { children: React.ReactNode }) {
   const [toasts, setToasts] = useState<Toast[]>([]);
 
   const showToast = useCallback((message: string, type: Toast['type'] = 'info') => {
-    const id = String(Date.now()) + Math.random().toString(36).slice(2, 8);
+    const id = (typeof crypto !== 'undefined' && (crypto as any).randomUUID)
+      ? (crypto as any).randomUUID()
+      : String(Date.now()) + Math.random().toString(36).slice(2, 8);
     setToasts((t) => [...t, { id, message, type }]);
     // auto remove
     setTimeout(() => setToasts((t) => t.filter((x) => x.id !== id)), 5000);

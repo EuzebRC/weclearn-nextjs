@@ -12,10 +12,26 @@ export async function GET() {
     if (supabase) {
       const { data, error } = await supabase.from('pages').select('*').order('created_at', { ascending: false });
       if (error) return NextResponse.json({ error: error.message }, { status: 500 });
-      return NextResponse.json({ pages: data || [] });
+      // include built-in site routes (home, contact) so the admin list shows them
+      const builtIns = [
+        { id: '__home', name: 'Home', slug: '', status: 'published' },
+        { id: '__contact', name: 'Contact', slug: 'contact', status: 'published' },
+      ];
+      const existingSlugs = new Set((data || []).map((p: any) => (p.slug || '').toString()));
+      const merged = [...builtIns.filter((b) => !existingSlugs.has(b.slug)), ...(data || [])];
+      return NextResponse.json({ pages: merged });
     }
     const pages = await localDb.listPages();
-    return NextResponse.json({ pages });
+    // include built-in site routes (home, contact)
+    const builtIns = [
+      { id: '__home', name: 'Home', slug: '', status: 'published', createdAt: new Date().toISOString() },
+      { id: '__contact', name: 'Contact', slug: 'contact', status: 'published', createdAt: new Date().toISOString() },
+    ];
+    const existingSlugs = new Set((pages || []).map((p: any) => (p.slug || '').toString()));
+    const merged = [...builtIns.filter((b) => !existingSlugs.has(b.slug)), ...pages];
+    // Do not include the generic courses listing page here since courses are managed separately
+    const filtered = merged.filter((p) => (p.slug || '').toString() !== 'courses');
+    return NextResponse.json({ pages: filtered });
   } catch (err: any) {
     return NextResponse.json({ error: err.message || String(err) }, { status: 500 });
   }

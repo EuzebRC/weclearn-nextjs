@@ -42,6 +42,7 @@ type Page = {
   name: string;
   slug: string;
   status: 'draft' | 'published';
+  design?: any;
   createdAt: string;
   updatedAt: string;
 };
@@ -61,6 +62,8 @@ type Template = {
   name: string;
   type: string;
   props: any;
+  thumbnail?: string;
+  cssHref?: string;
   createdAt: string;
 };
 
@@ -81,7 +84,7 @@ export async function createPage({ name, slug }: { name: string; slug?: string }
   if (pages.find((p) => p.slug === slug)) throw new Error('slug already exists');
 
   const now = new Date().toISOString();
-  const page: Page = { id: newId(), name, slug, status: 'draft', createdAt: now, updatedAt: now };
+  const page: Page = { id: newId(), name, slug, status: 'draft', createdAt: now, updatedAt: now, design: {} };
   pages.push(page);
   await writeJson('pages', pages);
   return page;
@@ -97,7 +100,7 @@ export async function getPageBySlug(slug: string): Promise<Page | undefined> {
   return pages.find((p) => p.slug === slug);
 }
 
-export async function updatePage(id: string, patch: Partial<Pick<Page, 'name' | 'slug' | 'status'>>): Promise<Page> {
+export async function updatePage(id: string, patch: Partial<Pick<Page, 'name' | 'slug' | 'status' | 'design'>>): Promise<Page> {
   const pages = await readJson<Page[]>('pages', []);
   const idx = pages.findIndex((p) => p.id === id);
   if (idx === -1) throw new Error('page not found');
@@ -111,9 +114,20 @@ export async function updatePage(id: string, patch: Partial<Pick<Page, 'name' | 
   }
   if (patch.name !== undefined) pages[idx].name = patch.name as string;
   if (patch.status !== undefined) pages[idx].status = patch.status as 'draft' | 'published';
+  if (patch.design !== undefined) pages[idx].design = patch.design as any;
   pages[idx].updatedAt = new Date().toISOString();
   await writeJson('pages', pages);
   return pages[idx];
+}
+
+export async function deletePage(id: string): Promise<void> {
+  const pages = await readJson<Page[]>('pages', []);
+  const filtered = pages.filter((p) => p.id !== id);
+  await writeJson('pages', filtered);
+  // also remove sections belonging to this page
+  const sections = await readJson<Section[]>('sections', []);
+  const remaining = sections.filter((s) => s.pageId !== id);
+  await writeJson('sections', remaining);
 }
 
 // Sections
@@ -186,6 +200,18 @@ export async function listTemplates(): Promise<Template[]> {
   return await readJson<Template[]>('templates', []);
 }
 
+export async function updateTemplate(templateId: string, patch: Partial<Pick<Template, 'name' | 'props' | 'thumbnail' | 'cssHref'>>): Promise<Template> {
+  const templates = await readJson<Template[]>('templates', []);
+  const idx = templates.findIndex((t) => t.id === templateId);
+  if (idx === -1) throw new Error('template not found');
+  if (patch.name !== undefined) templates[idx].name = patch.name as string;
+  if (patch.props !== undefined) templates[idx].props = patch.props as any;
+  if ((patch as any).thumbnail !== undefined) templates[idx].thumbnail = (patch as any).thumbnail;
+  if ((patch as any).cssHref !== undefined) (templates[idx] as any).cssHref = (patch as any).cssHref;
+  await writeJson('templates', templates);
+  return templates[idx];
+}
+
 export async function seedTemplatesIfEmpty(): Promise<Template[]> {
   const templates = await readJson<Template[]>('templates', []);
   if (templates.length > 0) return templates;
@@ -193,18 +219,160 @@ export async function seedTemplatesIfEmpty(): Promise<Template[]> {
   const now = new Date().toISOString();
   const newTemplates: Template[] = [];
 
-  // hero templates
+  // hero templates (rich content matching templet-html)
   for (let i = 1; i <= 5; i++) {
-    newTemplates.push({ id: newId(), name: `Hero ${i}`, type: 'hero', props: { headline: `Hero headline ${i}`, cta: 'Get started' }, createdAt: now });
+    newTemplates.push({
+      id: newId(),
+      name: `Hero ${i}`,
+      type: 'hero',
+      props: {
+        badge: '🚀 Welcome to WECLEARN • Worldwide E-Learning Campus',
+        headline: i === 1 ? 'The best E‑Learning &\nCertification Platform.' : `Hero headline ${i}`,
+        subtitle:
+          'Discover endless learning possibilities with us. From UK degree progression through vocationally related pathways to professional certifications like PMP, PHRi, CIPS, and IT courses, we’re your gateway to educational excellence.',
+        primaryCtaText: 'Explore Certifications',
+        primaryCtaHref: '#categories',
+        secondaryCtaText: 'Tech Support Opportunities',
+        secondaryCtaHref: '#categories',
+        imageSrc: '/images/hero.svg',
+        stats: [
+          { value: '73+', label: 'Legacy site pages' },
+          { value: '4', label: 'Certification tracks' },
+          { value: '100%', label: 'Mobile-first redesign' },
+        ],
+      },
+      thumbnail: '/templates/thumbs/hero.svg',
+      cssHref: '/templates/weclearn.css',
+      createdAt: now,
+    });
   }
-  // testimonials
+  // testimonials (rich items)
   for (let i = 1; i <= 5; i++) {
-    newTemplates.push({ id: newId(), name: `Testimonial ${i}`, type: 'testimonial', props: { author: `User ${i}`, quote: `This is testimonial ${i}` }, createdAt: now });
+    newTemplates.push({
+      id: newId(),
+      name: `Testimonial ${i}`,
+      type: 'testimonialsMarquee',
+      props: {
+        items: [
+          { quote: 'IELTS prep lessons were clear and the mock tests boosted my score.', author: 'Grace U.', role: 'Student', stars: 5 },
+          { quote: 'I finally understood cloud basics and started Azure confidently.', author: 'Jean P.', role: 'IT Support', stars: 5 },
+        ],
+      },
+      thumbnail: '/templates/thumbs/testimonial.svg',
+      cssHref: '/templates/weclearn.css',
+      createdAt: now,
+    });
   }
   // faqs
   for (let i = 1; i <= 5; i++) {
-    newTemplates.push({ id: newId(), name: `FAQ ${i}`, type: 'faq', props: { q: `Question ${i}?`, a: `Answer ${i}` }, createdAt: now });
+    newTemplates.push({
+      id: newId(),
+      name: `FAQ ${i}`,
+      type: 'paragraph',
+      props: { text: `Q${i}: Question ${i}?\nA: Answer ${i}` },
+      thumbnail: '/templates/thumbs/faq.svg',
+      cssHref: '/templates/weclearn.css',
+      createdAt: now,
+    });
   }
+
+  // Templates extracted from templet-html/index.html
+  newTemplates.push({
+    id: newId(),
+    name: 'Hero — WECLEARN',
+    type: 'hero',
+    props: {
+      badge: '🚀 Welcome to WECLEARN • Worldwide E-Learning Campus',
+      title: 'The best E‑Learning &\nCertification Platform.',
+      subtitle:
+        'Discover endless learning possibilities with us. From UK degree progression through vocationally related pathways to professional certifications like PMP, PHRi, CIPS, and IT courses, we’re your gateway to educational excellence.',
+      primaryCtaText: 'Explore Certifications',
+      primaryCtaHref: '#categories',
+      secondaryCtaText: 'Tech Support Opportunities',
+      secondaryCtaHref: '#categories',
+      imageSrc: '/images/hero.svg',
+    },
+    cssHref: '/templates/weclearn.css',
+    thumbnail: '/templates/thumbs/hero-weclearn.svg',
+    createdAt: now,
+  });
+
+  newTemplates.push({
+    id: newId(),
+    name: 'Categories Overview',
+    type: 'container',
+    props: {
+      columns: 3,
+      rows: 1,
+      children: [
+        { id: newId(), type: 'heading', props: { text: 'Categories of subject to explore' } },
+        { id: newId(), type: 'paragraph', props: { text: "Explore categories of subjects and learn from certified experts. Earn dual accreditation from the Government of Rwanda and prestigious professional bodies through our accredited higher learning institutions." } },
+        { id: newId(), type: 'container', props: { columns: 3, children: [
+          { id: newId(), type: 'paragraph', props: { text: 'PMI® Professional Course' } },
+          { id: newId(), type: 'paragraph', props: { text: 'HRCI® Professional Course' } },
+          { id: newId(), type: 'paragraph', props: { text: 'CIPS® Professional Course' } },
+        ] } }
+      ]
+    },
+    cssHref: '/templates/weclearn.css',
+    thumbnail: '/templates/thumbs/categories-overview.svg',
+    createdAt: now,
+  });
+
+  newTemplates.push({
+    id: newId(),
+    name: 'How It Works — Steps',
+    type: 'container',
+    props: {
+      columns: 1,
+      rows: 1,
+      children: [
+        { id: newId(), type: 'heading', props: { text: 'How it works at WEC' } },
+        { id: newId(), type: 'paragraph', props: { text: 'A Guide to Get started' } },
+        { id: newId(), type: 'container', props: { columns: 3, children: [
+          { id: newId(), type: 'heading', props: { text: 'Register at WEC' } },
+          { id: newId(), type: 'heading', props: { text: 'View the Categories of courses' } },
+          { id: newId(), type: 'heading', props: { text: 'Explore Skills and Certifications' } },
+        ] } }
+      ]
+    },
+    cssHref: '/templates/weclearn.css',
+    thumbnail: '/templates/thumbs/how-it-works.svg',
+    createdAt: now,
+  });
+
+  newTemplates.push({
+    id: newId(),
+    name: 'Testimonials Marquee',
+    type: 'testimonialsMarquee',
+    props: {
+      items: [
+        { quote: 'IELTS prep lessons were clear and the mock tests boosted my score.', name: 'Grace U.', role: 'Student', stars: 5 },
+        { quote: 'I finally understood cloud basics and started Azure confidently.', name: 'Jean P.', role: 'IT Support', stars: 5 },
+        { quote: 'Great trainers and very professional communication throughout.', name: 'Diane K.', role: 'Operations', stars: 5 },
+      ]
+    },
+    cssHref: '/templates/weclearn.css',
+    thumbnail: '/templates/thumbs/testimonials-marquee.svg',
+    createdAt: now,
+  });
+
+  newTemplates.push({
+    id: newId(),
+    name: 'Course Cards Grid',
+    type: 'container',
+    props: {
+      columns: 3,
+      children: [
+        { id: newId(), type: 'paragraph', props: { text: 'PMI® Professional Course' } },
+        { id: newId(), type: 'paragraph', props: { text: 'HRCI® Professional Course' } },
+        { id: newId(), type: 'paragraph', props: { text: 'CIPS® Professional Course' } },
+      ]
+    },
+    cssHref: '/templates/weclearn.css',
+    thumbnail: '/templates/thumbs/course-cards-grid.svg',
+    createdAt: now,
+  });
 
   await writeJson('templates', newTemplates);
   return newTemplates;
@@ -222,7 +390,9 @@ export default {
   addSection,
   updateSection,
   deleteSection,
+  deletePage,
   reorderSection,
   listTemplates,
   seedTemplatesIfEmpty,
+  updateTemplate,
 };

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#ffffff" />
+  <text x="600" y="48" text-anchor="middle" font-family="Inter, Arial" font-size="32" font-weight="700" fill="#0f172a">Our Outsourcing Services worldwide</text>
+  <g transform="translate(40,100)">
+    <!-- 6 cards in two rows of 3 -->
+    <g fill="#ec0a86">
+      <rect x="0" y="0" width="340" height="340" rx="6" />
+      <rect x="380" y="0" width="340" height="340" rx="6" />
+      <rect x="760" y="0" width="340" height="340" rx="6" />
+      <rect x="0" y="380" width="340" height="340" rx="6" />
+      <rect x="380" y="380" width="340" height="340" rx="6" />
+      <rect x="760" y="380" width="340" height="340" rx="6" fill="#111014" />
+    </g>
+
+    <g fill="#ffffff" font-family="Inter, Arial" font-size="18" font-weight="700">
+      <text x="170" y="40" text-anchor="middle">Customer Support</text>
+      <text x="550" y="40" text-anchor="middle">Setting Appointments</text>
+      <text x="930" y="40" text-anchor="middle">Social Media</text>
+      <text x="170" y="420" text-anchor="middle">Front end Development</text>
+      <text x="550" y="420" text-anchor="middle">VOIP Calls & Office Solutions</text>
+      <text x="930" y="420" text-anchor="middle">Back end Development</text>
+    </g>
+
+    <g fill="#ffffff" font-family="Inter, Arial" font-size="12">
+      <text x="40" y="80">Our Customer Support Agents are equipped with skills to uphold our clients inquiries. We support customers in using different technologies.</text>
+    </g>
+
+    <g>
+      <rect x="120" y="260" width="100" height="32" rx="16" fill="#ffffff" opacity="0.12" />
+      <rect x="500" y="260" width="100" height="32" rx="16" fill="#ffffff" opacity="0.12" />
+      <rect x="880" y="260" width="100" height="32" rx="16" fill="#ffffff" opacity="0.12" />
+      <rect x="120" y="640" width="100" height="32" rx="16" fill="#ffffff" opacity="0.12" />
+      <rect x="500" y="640" width="100" height="32" rx="16" fill="#ffffff" opacity="0.12" />
+      <rect x="880" y="640" width="100" height="32" rx="16" fill="#ffffff" opacity="0.12" />
+    </g>
+  </g>
+</svg>

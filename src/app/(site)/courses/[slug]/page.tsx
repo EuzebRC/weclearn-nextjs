@@ -25,9 +25,11 @@ export default async function CourseDetail({ params }: { params: Promise<{ slug:
   const paymentsActive = isPaymentsActive();
   const paid = !!course.is_paid;
 
+  const amount = course.price_cents / 100;
+  const formattedPrice = new Intl.NumberFormat('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 2 }).format(amount);
   const priceLabel = paid
     ? loggedIn
-      ? `${course.currency} ${(course.price_cents / 100).toLocaleString()}`
+      ? `${course.currency} ${formattedPrice}`
       : 'Price locked'
     : 'Free';
 

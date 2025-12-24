@@ -14,5 +14,41 @@
     "status": "published",
     "createdAt": "2025-12-18T18:54:55.625Z",
     "updatedAt": "2025-12-18T19:31:09.269Z"
+  },
+  {
+    "id": "166529f5-2a91-4ea6-88be-6422bfa1ee6f",
+    "name": "test-publish-page",
+    "slug": "test-publish-page",
+    "status": "published",
+    "createdAt": "2025-12-18T19:48:39.555Z",
+    "updatedAt": "2025-12-18T19:48:59.981Z"
+  },
+  {
+    "id": "0c64d6dd-710e-4831-ad12-ad1001c363d1",
+    "name": "cd-codex",
+    "slug": "cd-codex",
+    "status": "draft",
+    "createdAt": "2025-12-18T19:50:07.428Z",
+    "updatedAt": "2025-12-18T19:50:07.428Z"
+  },
+  {
+    "id": "568374c5-e309-4f19-81c1-fbffc152c991",
+    "name": "builder-test",
+    "slug": "builder-test",
+    "status": "published",
+    "createdAt": "2025-12-18T19:56:54.691Z",
+    "updatedAt": "2025-12-18T20:26:55.174Z"
+  },
+  {
+    "id": "0d48fac2-052b-47df-a0cb-983f95b093ce",
+    "name": "test",
+    "slug": "test",
+    "status": "published",
+    "createdAt": "2025-12-19T01:01:26.964Z",
+    "updatedAt": "2025-12-19T14:16:04.519Z",
+    "design": {
+      "background": "sky",
+      "importedTemplateCss": "/templates/weclearn.css"
+    }
   }
 ]
